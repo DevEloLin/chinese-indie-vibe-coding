@@ -1,6 +1,6 @@
 # 投稿自动审核 bot
 
-每天 20:00（UTC+4）由 GitHub Actions 运行 `.github/workflows/review-submissions.yml`，审核所有开放的「投稿」Issue。
+每天 20:00（UTC+4）由 GitHub Actions 运行 `.github/workflows/review-submissions.yml`，审核投稿类 Issue（标题含「投稿 / 收录」、带「投稿」标签或是表单格式）。**只处理 Issue 投稿；PR 投稿不经过机器人，由维护者人工校验合并。** 收录条目的署名是提交该 Issue 的 GitHub 账号。面向投稿人的说明见 [投稿指南](../../CONTRIBUTING.md#投稿后会发生什么)。
 
 ## 流程
 
