@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[xiaogongju68](https://github.com/xiaogongju68)**
+
+* :white_check_mark: [音频转文字](http://xiaogongju68.cn/)：Windows 桌面小工具，把音频转成文字，试用只转每文件前 2 分钟，歌曲可生成带时间的 SRT 歌词，永久版 68 元 / 24 小时版 10 元。🛠 Claude / Codex
+
 **[19941111](https://github.com/19941111)**
 
 * :white_check_mark: [小店对账台](https://shopcheck-cn.zhanghuilong0419.chatgpt.site/)：小店交班时，把订单和收款流水各粘贴一栏，在浏览器本地逐单合并分次收款和退款，找出总额刚好抵消的少收、多收和漏记，网页免登录免费使用。🛠 Codex（AI 辅助开发
