@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[2092372408-pixel](https://github.com/2092372408-pixel)**
+
+* :clock8: [Orikite 知鸢](https://edupilot.online/?lang=zh)：把 PDF 讲义拆成能逐节阅读、追问和练习的课程，遇到难题可以截屏提问，也能从 13 门内置双语课开始免费试学。🛠 Codex
+
 **[wanggeorge978-web](https://github.com/wanggeorge978-web)**
 
 * :white_check_mark: [轻画 AI](https://lightcanvasai.com/zh-hans/free-ai-image-generator/?preset=nightshop)：免费 AI 生图，免注册。把示例里的“植物店”改成“旧书店”，就能试做像素游戏背景，还能生成透明 PNG 道具。🛠 Codex
