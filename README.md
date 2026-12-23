@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[wanggeorge978-web](https://github.com/wanggeorge978-web)**
+
+* :white_check_mark: [轻画 AI](https://lightcanvasai.com/zh-hans/free-ai-image-generator/?preset=nightshop)：免费 AI 生图，免注册。把示例里的“植物店”改成“旧书店”，就能试做像素游戏背景，还能生成透明 PNG 道具。🛠 Codex
+
 **[xiaogongju68](https://github.com/xiaogongju68)**
 
 * :white_check_mark: [PDF极速转换工具](http://xiaogongju68.cn/)：Windows 桌面小工具，本地一键处理 PDF 转换，中文界面，可先试用，永久版 68 元 / 24 小时版 10 元。🛠 Claude / Codex
