@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[stevengongqwe-code](https://github.com/stevengongqwe-code)**
+
+* :white_check_mark: [NOVIP](https://novip.site)：大学生期末救急工具箱：约100个免费工具免登录打开就用，PDF压缩合并、证件照、成绩反推、报名照压到100KB内，文件在浏览器本地处理不上传。🛠 AI Agent 多模型协作（通义千问等）
+
 **[efancyllc](https://github.com/efancyllc)**
 
 * :white_check_mark: [Photo Time Check](https://photo-time-check.reassuringpineapple64.chatgpt.site/google-takeout-json-zh)：从 Google 相册搬家时，在浏览器本地核对照片和 JSON，选洛杉矶或上海等 19 个城市对照日期，遇到重名冲突先标出来。中文界面，检查和导出免费，另有可选的 39 美元书面试导方案。🛠 Codex、Claude Code（EFANCY LLC 开
