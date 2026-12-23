@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[feivora](https://github.com/feivora)**
+
+* :white_check_mark: [旅行地球](https://esim.feivora.com/globe/)：选一批旅行照片，去过的城市就在 3D 地球上亮起来，也能读登机牌或直接打「上海-巴黎-罗马」，最后导出竖版视频。免费、免登录，照片在浏览器里处理，不上传。🛠 Claude Code
+
 **[2092372408-pixel](https://github.com/2092372408-pixel)**
 
 * :clock8: [Orikite 知鸢](https://edupilot.online/?lang=zh)：把 PDF 讲义拆成能逐节阅读、追问和练习的课程，遇到难题可以截屏提问，也能从 13 门内置双语课开始免费试学。🛠 Codex
