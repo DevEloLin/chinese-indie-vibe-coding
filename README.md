@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[efancyllc](https://github.com/efancyllc)**
+
+* :white_check_mark: [Photo Time Check](https://photo-time-check.reassuringpineapple64.chatgpt.site/google-takeout-json-zh)：从 Google 相册搬家时，在浏览器本地核对照片和 JSON，选洛杉矶或上海等 19 个城市对照日期，遇到重名冲突先标出来。中文界面，检查和导出免费，另有可选的 39 美元书面试导方案。🛠 Codex、Claude Code（EFANCY LLC 开
+
 **[feivora](https://github.com/feivora)**
 
 * :white_check_mark: [旅行地球](https://esim.feivora.com/globe/)：选一批旅行照片，去过的城市就在 3D 地球上亮起来，也能读登机牌或直接打「上海-巴黎-罗马」，最后导出竖版视频。免费、免登录，照片在浏览器里处理，不上传。🛠 Claude Code
