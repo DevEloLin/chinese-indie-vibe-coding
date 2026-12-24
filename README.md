@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[mic-david](https://github.com/mic-david)**
+
+* :white_check_mark: [ExportFerry Bills](https://exportferry.com/odoo-vendor-bill-pdfs/)：财务接手 Odoo 备份时，在电脑上核对已过账采购账单和直接关联的 PDF，找出缺件。免费预览最多三行，一次性 US$19 版可按公司、供应商和账单导出原件，适用税另计。🛠 Codex
+
 **[hanxiaochi](https://github.com/hanxiaochi)**
 
 * :clock8: [一页表](https://hanxiaochi.github.io/FlowLens/word.html)：把 Word 表格的空白格变成填写区，下载一个 HTML 文件发给同事，断网也能填写、退回修改和打印。文档在浏览器本地处理。🛠 Codex
