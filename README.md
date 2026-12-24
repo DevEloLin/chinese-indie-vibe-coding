@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[yitiaodayu8885](https://github.com/yitiaodayu8885)**
+
+* :white_check_mark: [星幕礼台](https://zhuankuai.com/o/bread/uBDPtS5JA)：Windows 离线年会抽奖工具，1–2000 人名单留在本机，入场打印双联券，重名按编号领奖，12 人样例可免费试用，标准版 19.90 元。🛠 Codex
+
 **[haoxiaolong1102](https://github.com/haoxiaolong1102)**
 
 * :white_check_mark: [合流](https://heliuai.com/)：做 AI 作品时，在同一处查工具官网、找 GitHub Skills，缺人就发布需求，和搭档在项目工作室分工、交付。🛠 Codex
