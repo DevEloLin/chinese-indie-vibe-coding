@@ -96,6 +96,14 @@
 
 ### 2026 年 12 月
 
+**[hanxiaochi](https://github.com/hanxiaochi)**
+
+* :clock8: [一页表](https://hanxiaochi.github.io/FlowLens/word.html)：把 Word 表格的空白格变成填写区，下载一个 HTML 文件发给同事，断网也能填写、退回修改和打印。文档在浏览器本地处理。🛠 Codex
+
+**[yitiaodayu8885](https://github.com/yitiaodayu8885)**
+
+* :white_check_mark: [星幕礼台](https://zhuankuai.com/o/bread/uBDPtS5JA)：Windows 离线年会抽奖工具，1–2000 人名单留在本机，入场打印双联券，重名按编号领奖，12 人样例可免费试用，标准版 19.90 元。🛠 Codex
+
 **[fzlzjerry](https://github.com/fzlzjerry)**
 
 * :white_check_mark: [OhMyShot](https://www.ohmyshot.org/zh/)：Mac 上开会时截了好几页投影，事后搜图里的中文就能找回那几张，选中后一并拷出文字，或存成可搜索的 PDF。🛠 Claude、Codex · [仓库](https://github.com/MMFoundation/OhMyShot)
