@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[Tahoe0412](https://github.com/Tahoe0412)**
+
+* :white_check_mark: [短视频报价台](https://clip-quote-studio.ztq20050412.chatgpt.site/)：给接单剪辑师的中文报价计算器，拖动改稿时长就能看到时薪变化，反推下次应报的总价。🛠 Codex（剪辑师工具箱的独立项目
+
 **[ZheFeng](https://github.com/ZheFeng)**
 
 * :white_check_mark: [巨钳湾 · Echo Squad](https://loveaigame.com/zh/game/echo-squad)：每次出手，之前的骑士都会沿原路再冲一次。试着用三发反弹让双钳和宝石在同一拍亮起，闯过十二关拿满 36 星。🛠 OpenAI Codex
