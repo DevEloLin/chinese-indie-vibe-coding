@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[fzlzjerry](https://github.com/fzlzjerry)**
+
+* :white_check_mark: [OhMyShot](https://www.ohmyshot.org/zh/)：Mac 上开会时截了好几页投影，事后搜图里的中文就能找回那几张，选中后一并拷出文字，或存成可搜索的 PDF。🛠 Claude、Codex · [仓库](https://github.com/MMFoundation/OhMyShot)
+
 **[haoxiaolong1102](https://github.com/haoxiaolong1102)**
 
 * :white_check_mark: [合流](https://heliuai.com/)：做 AI 作品时，在同一处查工具官网、找 GitHub Skills，缺人就发布需求，和搭档在项目工作室分工、交付。🛠 Codex
