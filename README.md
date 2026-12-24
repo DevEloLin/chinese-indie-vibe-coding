@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[ZheFeng](https://github.com/ZheFeng)**
+
+* :white_check_mark: [巨钳湾 · Echo Squad](https://loveaigame.com/zh/game/echo-squad)：每次出手，之前的骑士都会沿原路再冲一次。试着用三发反弹让双钳和宝石在同一拍亮起，闯过十二关拿满 36 星。🛠 OpenAI Codex
+
 **[stevengongqwe-code](https://github.com/stevengongqwe-code)**
 
 * :white_check_mark: [NOVIP](https://novip.site)：大学生期末救急工具箱：约100个免费工具免登录打开就用，PDF压缩合并、证件照、成绩反推、报名照压到100KB内，文件在浏览器本地处理不上传。🛠 AI Agent 多模型协作（通义千问等）
