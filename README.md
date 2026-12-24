@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[haoxiaolong1102](https://github.com/haoxiaolong1102)**
+
+* :white_check_mark: [合流](https://heliuai.com/)：做 AI 作品时，在同一处查工具官网、找 GitHub Skills，缺人就发布需求，和搭档在项目工作室分工、交付。🛠 Codex
+
 **[Tahoe0412](https://github.com/Tahoe0412)**
 
 * :white_check_mark: [短视频报价台](https://clip-quote-studio.ztq20050412.chatgpt.site/)：给接单剪辑师的中文报价计算器，拖动改稿时长就能看到时薪变化，反推下次应报的总价。🛠 Codex（剪辑师工具箱的独立项目
