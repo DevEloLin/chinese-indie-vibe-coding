@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[Dante9k](https://github.com/Dante9k)**
+
+* :clock8: [帧笺 FrameNote](https://dante9k.github.io/framenote-offline/)：剪完片，在本地检查 SRT 和 VTT 字幕有没有重叠、闪得太快或一行太长，先对比时间轴再修复。免费体验版可编辑内置样例，离线完整版支持批量导入、ZIP 导出和 CSV 检查报告，拟一次性 29 元，现仅接受咨询。🛠 Codex
+
 **[qiaoshouqing](https://github.com/qiaoshouqing)**
 
 * :white_check_mark: [小游戏厅](https://littlegamehall.com/zh/)：点开就玩的网页小游戏站，有益智、街机和棋类，不用下载也不用注册，手机电脑都能玩，每款游戏都写明作者
