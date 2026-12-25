@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[kevindeng1989](https://github.com/kevindeng1989)**
+
+* :white_check_mark: [一卖 ERP](https://onesellerp.com/about.html)：TikTok Shop 多店卖家在一个后台按店核对订单、管库存、打单发货，绑店和这些日常手动操作都免费，店铺数量不限。🛠 Codex
+
 **[hldqiuye123](https://github.com/hldqiuye123)**
 
 * :white_check_mark: [选导师对照表](https://hldqiuye123.github.io/mentor-shortlist/)：给考研、保研和申博同学的选导师对照表，把自己的项目和各组近期论文放在一起比较，记录联系进度，免费本地保存，可导出 CSV。🛠 Codex · [仓库](https://github.com/hldqiuye123/mentor-shortlist)
