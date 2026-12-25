@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[qiaoshouqing](https://github.com/qiaoshouqing)**
+
+* :white_check_mark: [小游戏厅](https://littlegamehall.com/zh/)：点开就玩的网页小游戏站，有益智、街机和棋类，不用下载也不用注册，手机电脑都能玩，每款游戏都写明作者
+
 **[kevindeng1989](https://github.com/kevindeng1989)**
 
 * :white_check_mark: [一卖 ERP](https://onesellerp.com/about.html)：TikTok Shop 多店卖家在一个后台按店核对订单、管库存、打单发货，绑店和这些日常手动操作都免费，店铺数量不限。🛠 Codex
