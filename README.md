@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[hldqiuye123](https://github.com/hldqiuye123)**
+
+* :white_check_mark: [选导师对照表](https://hldqiuye123.github.io/mentor-shortlist/)：给考研、保研和申博同学的选导师对照表，把自己的项目和各组近期论文放在一起比较，记录联系进度，免费本地保存，可导出 CSV。🛠 Codex · [仓库](https://github.com/hldqiuye123/mentor-shortlist)
+
 **[mic-david](https://github.com/mic-david)**
 
 * :white_check_mark: [ExportFerry Bills](https://exportferry.com/odoo-vendor-bill-pdfs/)：财务接手 Odoo 备份时，在电脑上核对已过账采购账单和直接关联的 PDF，找出缺件。免费预览最多三行，一次性 US$19 版可按公司、供应商和账单导出原件，适用税另计。🛠 Codex
