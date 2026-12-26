@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[ciwewde](https://github.com/ciwewde)**
+
+* :white_check_mark: [两单之间](https://github.com/ciwewde/two-ledgers)：把店铺订单和结算流水分别粘进离线网页，就能查出少结、多结和缺单，点开差异能回到原表行号，重复流水会单独列出待核。🛠 OpenAI Codex（按用户需求完成开发、测试和说明
+
 **[Dante9k](https://github.com/Dante9k)**
 
 * :clock8: [帧笺 FrameNote](https://dante9k.github.io/framenote-offline/)：剪完片，在本地检查 SRT 和 VTT 字幕有没有重叠、闪得太快或一行太长，先对比时间轴再修复。免费体验版可编辑内置样例，离线完整版支持批量导入、ZIP 导出和 CSV 检查报告，拟一次性 29 元，现仅接受咨询。🛠 Codex
