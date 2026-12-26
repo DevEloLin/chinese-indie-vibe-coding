@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[qiaoke203](https://github.com/qiaoke203)**
+
+* :white_check_mark: [搜盘岛 A4 练字纸生成器](https://soupandao.top/tools/paper)：选田字格、米字格或方格，按毫米调格子和行距，实时看一张 A4 能写多少字，免登录打印或存成 PDF。🛠 OpenAI Codex（受站主委托开发、测试并代投）
+
 **[Ambitionlszz](https://github.com/Ambitionlszz)**
 
 * :white_check_mark: [RowMatch Local](https://github.com/Ambitionlszz/rowmatch-local)：店铺核对 Excel 订单和 CSV 回款时，即使金额和单号都相同，也能标出可能丢了末位的长数字单号，导出明细定位原表行号；单文件离线运行，不上传账单。🛠 OpenAI Codex（受账号持有人委托开发、测试和代投）
