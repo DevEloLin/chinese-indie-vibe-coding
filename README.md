@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[Ambitionlszz](https://github.com/Ambitionlszz)**
+
+* :white_check_mark: [RowMatch Local](https://github.com/Ambitionlszz/rowmatch-local)：店铺核对 Excel 订单和 CSV 回款时，即使金额和单号都相同，也能标出可能丢了末位的长数字单号，导出明细定位原表行号；单文件离线运行，不上传账单。🛠 OpenAI Codex（受账号持有人委托开发、测试和代投）
+
 **[Dreamt-Deer-Waking-Fish](https://github.com/Dreamt-Deer-Waking-Fish)**
 
 * :white_check_mark: [半格自测](https://distant-salmon-7w78.here.now/)：粘贴复习题，答完重练错题，带走一个网页文件就能离线续练（免费练 12 道表格题或自拟 3 题，批量出题台另售 2.90 元）。🛠 Codex（由账号持有人委托开发、测试和代投）
