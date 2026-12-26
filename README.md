@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[anlan666](https://github.com/anlan666)**
+
+* :white_check_mark: [Mask Repeat](https://anlan666.github.io/mask-repeat/?lang=zh)：给中文教程和报错截图批量打码，框一次就能遮住每张图同一位置的账号，遇到某一张文字移位可单独补画，逐张复核后在本地导出 PNG 压缩包。🛠 Codex（由 anlan666 发起并维护 · [仓库](https://github.com/anlan666/mask-repeat)
+
 **[xiba778-cell](https://github.com/xiba778-cell)**
 
 * :white_check_mark: [小炉账](https://zhuankuai.com/o/bread/u8V6Y9Pyp)：给私房烘焙师的电脑离线工具，输入团单份数和库存，算出每种原料要补几包，并导出不含成本的客户报价图。6.90 元买断。🛠 Codex（开发及受托代投）
