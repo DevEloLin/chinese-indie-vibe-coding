@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[huanghe0932-rgb](https://github.com/huanghe0932-rgb)**
+
+* :white_check_mark: [Superstorm 字幕](https://huanghe0932-rgb.github.io/superstorm-subtitle/)：把中文 LRC 和英文 SRT 拖进浏览器，按相同起点合成双语字幕，去重、修剪重叠后下载 SRT，全程在本机处理。🛠 OpenAI Codex · [仓库](https://github.com/huanghe0932-rgb/superstorm-subtitle)
+
 **[anlan666](https://github.com/anlan666)**
 
 * :white_check_mark: [Mask Repeat](https://anlan666.github.io/mask-repeat/?lang=zh)：给中文教程和报错截图批量打码，框一次就能遮住每张图同一位置的账号，遇到某一张文字移位可单独补画，逐张复核后在本地导出 PNG 压缩包。🛠 Codex（由 anlan666 发起并维护 · [仓库](https://github.com/anlan666/mask-repeat)
