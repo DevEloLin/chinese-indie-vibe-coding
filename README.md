@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[xiba778-cell](https://github.com/xiba778-cell)**
+
+* :white_check_mark: [小炉账](https://zhuankuai.com/o/bread/u8V6Y9Pyp)：给私房烘焙师的电脑离线工具，输入团单份数和库存，算出每种原料要补几包，并导出不含成本的客户报价图。6.90 元买断。🛠 Codex（开发及受托代投）
+
 **[qiaoke203](https://github.com/qiaoke203)**
 
 * :white_check_mark: [搜盘岛 A4 练字纸生成器](https://soupandao.top/tools/paper)：选田字格、米字格或方格，按毫米调格子和行距，实时看一张 A4 能写多少字，免登录打印或存成 PDF。🛠 OpenAI Codex（受站主委托开发、测试并代投）
