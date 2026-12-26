@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[Nuff5a1d](https://github.com/Nuff5a1d)**
+
+* :white_check_mark: [大千羊毛](https://kamisama.si/)：一个给饭搭子选午饭的微信小程序，可以把都愿意吃的菜放上像素飞镖盘，抽一道解决「随便吃点啥」，也能查看附近餐饮和出行优惠。🛠 OpenAI Codex、Antigravity
+
 **[clj53214-sketch](https://github.com/clj53214-sketch)**
 
 * :white_check_mark: [核价台](https://zhuankuai.com/o/bread/u9u9GOEuE)：给活动执行和采购人员的离线核价工具，从 Excel 或 WPS 粘贴两版物料清单，按编号核对增删和改价，标出小计填错的行，导出三张核对表。6.90 元买断。🛠 OpenAI Codex
