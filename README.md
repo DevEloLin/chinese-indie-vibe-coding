@@ -142,6 +142,7 @@
 
 **[mic-david](https://github.com/mic-david)**
 
+* :white_check_mark: [ExportFerry Conversations](https://exportferry.com/osticket-export-replies/)：客服团队停用 osTicket 前，可以在电脑本机把 SQL 备份里的来信和回复按工单整理，导出 TXT、CSV 或 JSONL，不含附件。最早两张符合条件的工单可免费导出，批量版一次性 US$12，适用税另计。🛠 Codex
 * :white_check_mark: [ExportFerry Bills](https://exportferry.com/odoo-vendor-bill-pdfs/)：财务接手 Odoo 备份时，在电脑上核对已过账采购账单和直接关联的 PDF，找出缺件。免费预览最多三行，一次性 US$19 版可按公司、供应商和账单导出原件，适用税另计。🛠 Codex
 
 **[hanxiaochi](https://github.com/hanxiaochi)**
