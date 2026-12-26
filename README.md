@@ -96,6 +96,11 @@
 
 ### 2026 年 12 月
 
+**[clj53214-sketch](https://github.com/clj53214-sketch)**
+
+* :white_check_mark: [核价台](https://zhuankuai.com/o/bread/u9u9GOEuE)：给活动执行和采购人员的离线核价工具，从 Excel 或 WPS 粘贴两版物料清单，按编号核对增删和改价，标出小计填错的行，导出三张核对表。6.90 元买断。🛠 OpenAI Codex
+* :white_check_mark: [回棚单](https://zhuankuai.com/o/bread/u25OR4wDQ)：配音台本离线核对工具，按固定编号对比两稿的台词、角色和标点，逐句确认后为每位演员导出补录清单。含免费示例，导入自有台本版 9.90 元买断。🛠 OpenAI Codex
+
 **[sen2450yang](https://github.com/sen2450yang)**
 
 * :white_check_mark: [夜市换班](https://sen2450yang.github.io/night-market-memory/)：年会投屏记住十二个摊位，熄灯后找出谁换了货，全场举纸牌作答，三题免费玩，另有 29.90 元的 72 题离线分队计分版。🛠 OpenAI Codex（受账号持有人委托开发、测试和代投）
