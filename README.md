@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[limengfanqq](https://github.com/limengfanqq)**
+
+* :clock8: [叙场 Inkstage](https://limengfanqq.github.io/inkstage-demo/)：在雾中渡口、太空电台或海边书店选一条路，读出十二种结局，还能改对白样式、切换手机画幅，导出自己的故事设置。🛠 OpenAI Codex（开发、测试和经授权代投）
+
 **[zfz-star](https://github.com/zfz-star)**
 
 * :white_check_mark: [箱算簿](https://xiangsuanbu.joviallobster1024.chatgpt.site/)：外贸跟单员输入尺寸、重量和件数，就能按自家箱型与运价比较同一货号的分箱费用，复制含运报价，单品试算和两列订单核对免费，批量出单另有付费版。🛠 OpenAI Codex（AI 辅助开发及授权代投）
