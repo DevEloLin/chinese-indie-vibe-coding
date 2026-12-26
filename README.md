@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[JiuYue0820](https://github.com/JiuYue0820)**
+
+* :clock8: [Aelunae](https://aelunae.com/)：让 AI 在指定窗口干活，临时改主意时，说「上一题」就能改选要处理的文件。🛠 Codex · [仓库](https://github.com/JiuYue0820/Aelunae)
+
 **[huanghe0932-rgb](https://github.com/huanghe0932-rgb)**
 
 * :white_check_mark: [Superstorm 字幕](https://huanghe0932-rgb.github.io/superstorm-subtitle/)：把中文 LRC 和英文 SRT 拖进浏览器，按相同起点合成双语字幕，去重、修剪重叠后下载 SRT，全程在本机处理。🛠 OpenAI Codex · [仓库](https://github.com/huanghe0932-rgb/superstorm-subtitle)
