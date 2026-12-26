@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[Dreamt-Deer-Waking-Fish](https://github.com/Dreamt-Deer-Waking-Fish)**
+
+* :white_check_mark: [半格自测](https://distant-salmon-7w78.here.now/)：粘贴复习题，答完重练错题，带走一个网页文件就能离线续练（免费练 12 道表格题或自拟 3 题，批量出题台另售 2.90 元）。🛠 Codex（由账号持有人委托开发、测试和代投）
+
 **[ciwewde](https://github.com/ciwewde)**
 
 * :white_check_mark: [两单之间](https://github.com/ciwewde/two-ledgers)：把店铺订单和结算流水分别粘进离线网页，就能查出少结、多结和缺单，点开差异能回到原表行号，重复流水会单独列出待核。🛠 OpenAI Codex（按用户需求完成开发、测试和说明
