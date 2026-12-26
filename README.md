@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[zfz-star](https://github.com/zfz-star)**
+
+* :white_check_mark: [箱算簿](https://xiangsuanbu.joviallobster1024.chatgpt.site/)：外贸跟单员输入尺寸、重量和件数，就能按自家箱型与运价比较同一货号的分箱费用，复制含运报价，单品试算和两列订单核对免费，批量出单另有付费版。🛠 OpenAI Codex（AI 辅助开发及授权代投）
+
 **[JiuYue0820](https://github.com/JiuYue0820)**
 
 * :clock8: [Aelunae](https://aelunae.com/)：让 AI 在指定窗口干活，临时改主意时，说「上一题」就能改选要处理的文件。🛠 Codex · [仓库](https://github.com/JiuYue0820/Aelunae)
