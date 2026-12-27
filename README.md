@@ -98,6 +98,7 @@
 
 **[Charles-sys185](https://github.com/Charles-sys185)**
 
+* :white_check_mark: [简报台](https://zhuankuai.com/o/bread/utK3V23zU)：电脑离线汇总 CSV 订单，显示趋势和异常行号，252 条模拟交易免费试用，个人自用完整版 12.90 元买断。🛠 OpenAI Codex
 * :white_check_mark: [锦上抽奖](https://zhuankuai.com/o/bread/uALeI3T0f)：电脑离线抽奖，确认入册后跨轮防重，可用36个虚构姓名免费试抽，个人自用完整版9.90元买断。🛠 OpenAI Codex
 
 **[WalkeYu](https://github.com/WalkeYu)**
