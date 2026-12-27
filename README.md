@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[si-yu-aa](https://github.com/si-yu-aa)**
+
+* :clock8: [格点对账](https://gridnote-match.ssy1231.chatgpt.site)：订单和收款合计相等也能查出串单。粘贴两列，自动合并分次收款和退款，标出异常单的原始行号，支持导出 CSV。对账在本机完成，基础功能免费。🛠 Codex（AI 助手经授权代投）
+
 **[Vanilla99](https://github.com/Vanilla99)**
 
 * :white_check_mark: [313 周后](https://vanilla99.github.io/313weeks/)：2021 和 2027 的星期完全相同，双休调休下却有 18 天班休相反，点选日期就能对照、存图，还能打印整套月历。🛠 Codex · [仓库](https://github.com/Vanilla99/313weeks)
