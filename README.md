@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[ZoeWang1024](https://github.com/ZoeWang1024)**
+
+* :white_check_mark: [方格与刻度 · 小店对账台](https://grid-and-dial-studio.quartzember1024.chatgpt.site/)：把订单和结算表各粘贴两列，免费找出缺单、重单和一加一减被总额掩盖的差异，明细只在浏览器里处理。🛠 OpenAI Codex 辅助开发并受托代投
+
 **[xianliflc](https://github.com/xianliflc)**
 
 * :white_check_mark: [移植游戏](https://xianliflc.github.io/java_port_games/)：老 Java 手机游戏打开网页就能玩：不只是移植，还修原版缺陷、优化画面和操作、增加新内容，每天更新。免费，含原版素材的非官方项目。🛠 Claude、Grok
