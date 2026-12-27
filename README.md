@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[Charles-sys185](https://github.com/Charles-sys185)**
+
+* :white_check_mark: [锦上抽奖](https://zhuankuai.com/o/bread/uALeI3T0f)：电脑离线抽奖，确认入册后跨轮防重，可用36个虚构姓名免费试抽，个人自用完整版9.90元买断。🛠 OpenAI Codex
+
 **[WalkeYu](https://github.com/WalkeYu)**
 
 * :white_check_mark: [Channel 90 · 90 年代美剧职业竞猜](https://sitcomjobs.jimyu925.com/)：中文美剧迷可以在英语角轮流读题，凭「西雅图的精神科医生改做电台主持」这样的英文线索四选一猜剧名，答完能查对应剧集、重练错题（英文界面，两轮共 20 题，免费免注册）。🛠 Codex
