@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[Vanilla99](https://github.com/Vanilla99)**
+
+* :white_check_mark: [313 周后](https://vanilla99.github.io/313weeks/)：2021 和 2027 的星期完全相同，双休调休下却有 18 天班休相反，点选日期就能对照、存图，还能打印整套月历。🛠 Codex · [仓库](https://github.com/Vanilla99/313weeks)
+
 **[Nuff5a1d](https://github.com/Nuff5a1d)**
 
 * :white_check_mark: [大千羊毛](https://kamisama.si/)：一个给饭搭子选午饭的微信小程序，可以把都愿意吃的菜放上像素飞镖盘，抽一道解决「随便吃点啥」，也能查看附近餐饮和出行优惠。🛠 OpenAI Codex、Antigravity
