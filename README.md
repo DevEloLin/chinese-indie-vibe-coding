@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[parseLong](https://github.com/parseLong)**
+
+* :white_check_mark: [收件核对台](https://zhuankuai.com/o/bread/ueGfTcIpd)：老师收作业时，从 Excel 粘贴名单、选文件夹，就能在电脑上按编号查漏交和重交，选好修订稿再按班级打包。每批 10 项内免费，2000 项版单人买断 10.90 元。🛠 OpenAI Codex
+
 **[jimmysenior](https://github.com/jimmysenior)**
 
 * :white_check_mark: [LobbyClip](https://www.lobbyclip.com/zh)：上传两张朋友、情侣或宠物照片，选模板制作双人 AI 短片；先免费看照片排版，再按次付费生成，无需订阅。🛠 Codex（项目方确认主要代码由 AI 编写
