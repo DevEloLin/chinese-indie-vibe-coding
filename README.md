@@ -147,6 +147,7 @@
 
 **[clj53214-sketch](https://github.com/clj53214-sketch)**
 
+* :white_check_mark: [青图 CAD 查看器](https://zhuankuai.com/o/bread/u1OJYVqpL)：适合在 Mac 上核对平面图的中文 DWG / DXF 查看器，能隐藏图层、捕捉端点量距、算面积，把局部和测量标记导出 PDF。图纸留在本机。Apple 芯片、macOS 15 及以上，单机激活 19.90 元。🛠 OpenAI Codex
 * :white_check_mark: [核价台](https://zhuankuai.com/o/bread/u9u9GOEuE)：给活动执行和采购人员的离线核价工具，从 Excel 或 WPS 粘贴两版物料清单，按编号核对增删和改价，标出小计填错的行，导出三张核对表。6.90 元买断。🛠 OpenAI Codex
 * :white_check_mark: [回棚单](https://zhuankuai.com/o/bread/u25OR4wDQ)：配音台本离线核对工具，按固定编号对比两稿的台词、角色和标点，逐句确认后为每位演员导出补录清单。含免费示例，导入自有台本版 9.90 元买断。🛠 OpenAI Codex
 
