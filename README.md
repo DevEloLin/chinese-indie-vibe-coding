@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[shengmingdeguoke140-ship-it](https://github.com/shengmingdeguoke140-ship-it)**
+
+* :white_check_mark: [FrameLark Lite](https://github.com/shengmingdeguoke140-ship-it/FrameLark-Lite)：剪辑时想让别人看懂要改哪几处，下载单文件网页，在本地选取或均分截取四帧，拖动排序，导出带时间码和短注的分镜图，原片不用上传。🛠 OpenAI Codex 辅助开发、测试并受托代投
+
 **[Charles-sys185](https://github.com/Charles-sys185)**
 
 * :white_check_mark: [简报台](https://zhuankuai.com/o/bread/utK3V23zU)：电脑离线汇总 CSV 订单，显示趋势和异常行号，252 条模拟交易免费试用，个人自用完整版 12.90 元买断。🛠 OpenAI Codex
