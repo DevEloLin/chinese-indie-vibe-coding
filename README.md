@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[yuqianz750-oss](https://github.com/yuqianz750-oss)**
+
+* :clock8: [回款找单](https://which-invoices.enzoz0911.chatgpt.site/zh)：客户打来一笔款却没附单号？粘贴待收金额，比较几种金额相符的组合，还能复制一段话向客户确认，负数退款和已扣手续费也能一起算。🛠 Codex 开发并经项目所有者授权代投
+
 **[si-yu-aa](https://github.com/si-yu-aa)**
 
 * :clock8: [格点对账](https://gridnote-match.ssy1231.chatgpt.site)：订单和收款合计相等也能查出串单。粘贴两列，自动合并分次收款和退款，标出异常单的原始行号，支持导出 CSV。对账在本机完成，基础功能免费。🛠 Codex（AI 助手经授权代投）
