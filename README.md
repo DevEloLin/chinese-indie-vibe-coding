@@ -96,6 +96,8 @@
 
 ### 2026 年 12 月
 
+-   [dpeakm](https://dpeakm.com/)   -   狄洺的个人站：AI日报每天一期、福利专区逐个核免费额度条款、博客实测AI工具。
+
 **[WalkeYu](https://github.com/WalkeYu)**
 
 * :white_check_mark: [Channel 90 · 90 年代美剧职业竞猜](https://sitcomjobs.jimyu925.com/)：中文美剧迷可以在英语角轮流读题，凭「西雅图的精神科医生改做电台主持」这样的英文线索四选一猜剧名，答完能查对应剧集、重练错题（英文界面，两轮共 20 题，免费免注册）。🛠 Codex
