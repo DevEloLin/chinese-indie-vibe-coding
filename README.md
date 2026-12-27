@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[jimmysenior](https://github.com/jimmysenior)**
+
+* :white_check_mark: [LobbyClip](https://www.lobbyclip.com/zh)：上传两张朋友、情侣或宠物照片，选模板制作双人 AI 短片；先免费看照片排版，再按次付费生成，无需订阅。🛠 Codex（项目方确认主要代码由 AI 编写
+
 **[shengmingdeguoke140-ship-it](https://github.com/shengmingdeguoke140-ship-it)**
 
 * :white_check_mark: [FrameLark Lite](https://github.com/shengmingdeguoke140-ship-it/FrameLark-Lite)：剪辑时想让别人看懂要改哪几处，下载单文件网页，在本地选取或均分截取四帧，拖动排序，导出带时间码和短注的分镜图，原片不用上传。🛠 OpenAI Codex 辅助开发、测试并受托代投
