@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[qnian-168](https://github.com/qnian-168)**
+
+* :white_check_mark: [对版 · 双面小卡试印台](https://duiban-print.plushpark1024.chatgpt.site)：输入款数和份数算出 A4 用纸量，点选正面查看末页背图位置。中文网页免登录，可免费试印编号页，另有可导入自己照片的电脑离线版，批量版 6.9 元买断。🛠 Codex
+
 **[yuqianz750-oss](https://github.com/yuqianz750-oss)**
 
 * :clock8: [回款找单](https://which-invoices.enzoz0911.chatgpt.site/zh)：客户打来一笔款却没附单号？粘贴待收金额，比较几种金额相符的组合，还能复制一段话向客户确认，负数退款和已扣手续费也能一起算。🛠 Codex 开发并经项目所有者授权代投
