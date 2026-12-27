@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[xianliflc](https://github.com/xianliflc)**
+
+* :white_check_mark: [移植游戏](https://xianliflc.github.io/java_port_games/)：老 Java 手机游戏打开网页就能玩：不只是移植，还修原版缺陷、优化画面和操作、增加新内容，每天更新。免费，含原版素材的非官方项目。🛠 Claude、Grok
+
 **[parseLong](https://github.com/parseLong)**
 
 * :white_check_mark: [收件核对台](https://zhuankuai.com/o/bread/ueGfTcIpd)：老师收作业时，从 Excel 粘贴名单、选文件夹，就能在电脑上按编号查漏交和重交，选好修订稿再按班级打包。每批 10 项内免费，2000 项版单人买断 10.90 元。🛠 OpenAI Codex
