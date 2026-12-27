@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[WalkeYu](https://github.com/WalkeYu)**
+
+* :white_check_mark: [Channel 90 · 90 年代美剧职业竞猜](https://sitcomjobs.jimyu925.com/)：中文美剧迷可以在英语角轮流读题，凭「西雅图的精神科医生改做电台主持」这样的英文线索四选一猜剧名，答完能查对应剧集、重练错题（英文界面，两轮共 20 题，免费免注册）。🛠 Codex
+
 **[Ashlad77](https://github.com/Ashlad77)**
 
 * :clock8: [图序 · 图纸交付核对台](https://cosmic-memoir-zh65.here.now/)：发图清单和文件夹都是三张图，也可能漏一张、多一张、夹着一张旧版。粘贴 Excel 清单，在浏览器本地按图号和文件名中的版次核对，确认后下载改名副本和清册。🛠 OpenAI Codex
