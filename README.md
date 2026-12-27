@@ -139,6 +139,7 @@
 
 **[Vanilla99](https://github.com/Vanilla99)**
 
+* :white_check_mark: [小事存根](https://vanilla99.github.io/little-receipt/)：把「我蹲下系鞋带，你在路口等我」这样的小事印成一张小鸟插画票，免费保存，文字留在本机。🛠 Codex
 * :white_check_mark: [313 周后](https://vanilla99.github.io/313weeks/)：2021 和 2027 的星期完全相同，双休调休下却有 18 天班休相反，点选日期就能对照、存图，还能打印整套月历。🛠 Codex · [仓库](https://github.com/Vanilla99/313weeks)
 
 **[Nuff5a1d](https://github.com/Nuff5a1d)**
