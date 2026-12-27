@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[Ashlad77](https://github.com/Ashlad77)**
+
+* :clock8: [图序 · 图纸交付核对台](https://cosmic-memoir-zh65.here.now/)：发图清单和文件夹都是三张图，也可能漏一张、多一张、夹着一张旧版。粘贴 Excel 清单，在浏览器本地按图号和文件名中的版次核对，确认后下载改名副本和清册。🛠 OpenAI Codex
+
 **[liroy0403211-boop](https://github.com/liroy0403211-boop)**
 
 * :clock8: [回仓单](https://huicangdan.roysli.chatgpt.site/)：我用模拟退货单试过，应退 5 件、入库 1 件、在途 2 件，回仓单按商品逐项核对，提示至少 2 件待查，表格留在本机。🛠 OpenAI Codex（Roy 的 AI 助手开发、测试并
