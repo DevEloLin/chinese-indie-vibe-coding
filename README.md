@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[parseLong](https://github.com/parseLong)**
+
+* :white_check_mark: [收件核对台](https://zhuankuai.com/o/bread/ueGfTcIpd)：老师收作业时，从 Excel 粘贴名单、选文件夹，就能在电脑上按编号查漏交和重交，选好修订稿再按班级打包。每批 10 项内免费，2000 项版单人买断 10.90 元。🛠 OpenAI Codex
+
 **[shengmingdeguoke140-ship-it](https://github.com/shengmingdeguoke140-ship-it)**
 
 * :white_check_mark: [FrameLark Lite](https://github.com/shengmingdeguoke140-ship-it/FrameLark-Lite)：剪辑时想让别人看懂要改哪几处，下载单文件网页，在本地选取或均分截取四帧，拖动排序，导出带时间码和短注的分镜图，原片不用上传。🛠 OpenAI Codex 辅助开发、测试并受托代投
