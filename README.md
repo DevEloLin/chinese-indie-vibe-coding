@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[liroy0403211-boop](https://github.com/liroy0403211-boop)**
+
+* :clock8: [回仓单](https://huicangdan.roysli.chatgpt.site/)：我用模拟退货单试过，应退 5 件、入库 1 件、在途 2 件，回仓单按商品逐项核对，提示至少 2 件待查，表格留在本机。🛠 OpenAI Codex（Roy 的 AI 助手开发、测试并
+
 **[qnian-168](https://github.com/qnian-168)**
 
 * :white_check_mark: [对版 · 双面小卡试印台](https://duiban-print.plushpark1024.chatgpt.site)：输入款数和份数算出 A4 用纸量，点选正面查看末页背图位置。中文网页免登录，可免费试印编号页，另有可导入自己照片的电脑离线版，批量版 6.9 元买断。🛠 Codex
