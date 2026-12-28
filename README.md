@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[langhun1](https://github.com/langhun1)**
+
+* :clock8: [再放一遍星期三](https://langhun1.github.io/second-show/)：在一座快要拆掉的电影院里翻票根、摇放映机，走到四种结局之一，散场后还可以把自己的对白搬上银幕。🛠 OpenAI Codex 经 langhun1 授权代投
+
 **[2466173073guo-lang](https://github.com/2466173073guo-lang)**
 
 * :white_check_mark: [开场有礼·年会离线工具箱](https://kaichangyouli-live.lfio298971.chatgpt.site/)：年会抽奖时，三位里一位没到，只补抽空出的名额。网页可用 60 个虚构号码试抽，免费取用主持词和双联号码券样张。电脑离线版 39.90 元买断。图文含 AI 生成内容。🛠 Codex
