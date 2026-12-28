@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[oylw85813-boop](https://github.com/oylw85813-boop)**
+
+* :clock8: [星轨邮差](https://orbital-post-play.oylw85813.chatgpt.site/)：转动轨道给每颗星星送信，12 关免费中文网页解谜，欢迎试玩并告诉我们哪一关最想再玩；可选不参加统计，成年首次玩家可自愿匿名评分。🛠 OpenAI Codex（项目方授权 AI 助手代投）
+
 **[LexianLix](https://github.com/LexianLix)**
 
 * :white_check_mark: [BiliKino · 哔哩映社](https://github.com/LexianLix/BiliKino)：Rust + Tauri v2 的 Windows B 站第三方桌面客户端，液态玻璃界面、多屏直播、AI 省流总结，安装包约 18MB，MIT 开源；个人学习自用，权益取决于自有账号。🛠 Antigravity · [仓库](https://github.com/LexianLix/BiliKino)
