@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[2466173073guo-lang](https://github.com/2466173073guo-lang)**
+
+* :white_check_mark: [开场有礼·年会离线工具箱](https://kaichangyouli-live.lfio298971.chatgpt.site/)：年会抽奖时，三位里一位没到，只补抽空出的名额。网页可用 60 个虚构号码试抽，免费取用主持词和双联号码券样张。电脑离线版 39.90 元买断。图文含 AI 生成内容。🛠 Codex
+
 **[woshigodness](https://github.com/woshigodness)**
 
 * :white_check_mark: [小店手记](https://xiaodian-shouji-stock.spectacularpage4096.chatgpt.site/stall)：摆摊收摊时，填入备货、已售和还能留用的数量，就能分开算出报损成本与当天结余，复制一张小票到手机备忘录。🛠 Codex
