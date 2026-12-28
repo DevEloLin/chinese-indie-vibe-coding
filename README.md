@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[bearea](https://github.com/bearea)**
+
+* :white_check_mark: [Glean 拾臻](https://bearea.github.io/Glean/zh.html)：自托管语音笔记，搜一句话就能回听会议原声，展开「每日回响」能看到当时约好的事后来做得怎么样，Codex 和 Claude Code 也能查同一份记录。🛠 OpenAI Codex · [仓库](https://github.com/bearea/Glean)
+
 **[langhun1](https://github.com/langhun1)**
 
 * :clock8: [再放一遍星期三](https://langhun1.github.io/second-show/)：在一座快要拆掉的电影院里翻票根、摇放映机，走到四种结局之一，散场后还可以把自己的对白搬上银幕。🛠 OpenAI Codex 经 langhun1 授权代投
