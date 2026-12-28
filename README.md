@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[woshigodness](https://github.com/woshigodness)**
+
+* :white_check_mark: [小店手记](https://xiaodian-shouji-stock.spectacularpage4096.chatgpt.site/stall)：摆摊收摊时，填入备货、已售和还能留用的数量，就能分开算出报损成本与当天结余，复制一张小票到手机备忘录。🛠 Codex
+
 **[TerryHank](https://github.com/TerryHank)**
 
 * :white_check_mark: [豆量单随身版](https://magpieusercontent.com/a/pomljf3aa44mpo43)：8 人拼豆课，库存 183 颗和 184 颗为什么会差一整包？填自己的色号、用量和库存，免费算出每色要补几包，拿料时逐项打勾。网页免登录，数据只在当前页计算。另有 5.90 元电脑离线版可导入多张用量表。🛠 OpenAI Codex 辅助开发、测试
