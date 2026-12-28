@@ -49,6 +49,21 @@ class DecideTest(unittest.TestCase):
     def test_excluded_type_low_confidence_goes_to_manual(self):
         self.assertEqual(decide(rules(), verdict(excluded_type="template", confidence="low")).kind, "manual")
 
+    def test_content_site_high_confidence_is_rejected(self):
+        d = decide(rules(), verdict(excluded_type="content_site"))
+        self.assertEqual(d, Decision("reject", ("excluded:content_site",)))
+
+    def test_dev_tool_goes_to_manual_not_reject(self):
+        self.assertEqual(decide(rules(), verdict(excluded_type="dev_tool")).kind, "manual")
+
+    def test_clearly_non_chinese_product_is_rejected(self):
+        d = decide(rules(), verdict(chinese_audience="no"))
+        self.assertEqual(d, Decision("reject", ("not_chinese",)))
+
+    def test_non_chinese_with_low_confidence_asks_for_info_instead(self):
+        d = decide(rules(), verdict(chinese_audience="no", confidence="medium"))
+        self.assertNotEqual(d.kind, "accept")
+
     def test_unclear_chinese_audience_needs_info(self):
         d = decide(rules(), verdict(chinese_audience="unclear"))
         self.assertEqual(d, Decision("needs_info", ("no_chinese_audience",)))
