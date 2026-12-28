@@ -123,3 +123,15 @@ class MessagesTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CriteriaWordingTests(unittest.TestCase):
+    def test_reject_reasons_for_new_codes_are_readable(self):
+        self.assertIn("内容站", build_comment("reject", ("excluded:content_site",), "x"))
+        self.assertIn("非中文", build_comment("reject", ("not_chinese",), "x"))
+
+    def test_criteria_cover_compliance_and_link_to_full_section(self):
+        text = build_comment("reject", ("not_chinese",), "x")
+        self.assertIn("账号买卖", text)
+        self.assertIn("入选标准提交前自查", text)
+

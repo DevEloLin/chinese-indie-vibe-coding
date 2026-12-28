@@ -2,16 +2,16 @@
 
 # 中文独立开发者 Vibe Coding 作品集
 
-**中国独立开发者 Vibe Coding 项目列表 · 分享大家都在做什么**
+**中文圈独立开发者 Vibe Coding 作品列表 · 分享大家都在做什么**
 
 *你用 AI / Vibe Coding 做了个东西？发上来，让更多人看见。*
 
 [![投稿](https://img.shields.io/badge/欢迎-投稿-brightgreen?style=for-the-badge)](../../issues/new?template=submit-project.yml)&nbsp;
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-1f6feb?style=for-the-badge)](./CONTRIBUTING.md)&nbsp;
-![面向](https://img.shields.io/badge/面向-中文·中国独立开发者-orange?style=for-the-badge)
+![面向](https://img.shields.io/badge/面向-中文圈独立开发者-orange?style=for-the-badge)
 
-面向中文、面向中国独立开发者 —— 收录用 AI 编程做出来的**独立产品**，人人可投稿。<br/>
-只放能打开、能用的作品，不放教程、资源合集或纯代码库。
+面向中文圈 —— 收录用 AI 编程做出来的**独立产品**，人人可投稿。<br/>
+只放现在就能打开、能用的作品，不放教程、内容站、资源合集或纯代码库。
 
 </div>
 
@@ -29,17 +29,19 @@
 
 ## 🧭 这是什么
 
-**Vibe Coding**（氛围编程）＝ 主要通过向 AI 编程工具描述需求、把想法直接做成能跑的产品。这份清单专收**中文独立开发者用 Vibe Coding 做出来的真实作品**，社区投稿、按时间持续更新。
+**Vibe Coding**（氛围编程）＝ 主要通过向 AI 编程工具描述需求、把想法直接做成能跑的产品。这份清单专收**中文圈独立开发者用 Vibe Coding 做出来的真实作品**，社区投稿、按时间持续更新。
 
-**入选标准**
+**入选标准**（下面 5 条须同时满足）
 
-- ✅ 能打开、能用的**产品**：网站 / App / 小程序 / 桌面工具 / 浏览器插件，有可访问的链接
-- ✅ **独立 / 个人开发者**作品（一个人或很小的团队）
-- ✅ 开发过程**大量借助 AI 编程**（Cursor / Claude Code / Codex / Copilot …）
-- ✅ **面向中文圈**：介绍或界面明确面向中文用户（只写「支持简体中文」不够）
-- ❌ 不收：教程、课程、资源合集、纯代码库 / 框架 / 模板、纯 API、主要面向开发者的开发者工具
+1. **是成品**：现在就能打开、能用的网站 / App / 小程序 / 桌面工具 / 浏览器插件，有可访问的链接。付费也可以；只有源码、等待名单、调研问卷不算
+2. **独立 / 个人开发者**作品：一个人或很小的团队，不是大公司或机构的官方产品
+3. 开发过程**大量借助 AI 编程**（Cursor / Claude Code / Codex / Copilot …），请写明用了哪些工具
+4. **面向中文圈**：中文是主要服务语言之一，有中文介绍或界面，简体、繁体都可以；只写「支持简体中文」不够
+5. **合规**：不涉及盗版、账号买卖 / 代充 / 共享、绕过平台限制、博彩、成人等
 
-> 「独立开发者」和「用 AI 编程」以投稿人在表单里的勾选和说明为准，机器人不做核实。
+❌ **不收**：教程、课程、个人网站 / 博客 / 日报等内容站、资源合集、纯代码库 / 框架 / 模板、纯 API、主要面向开发者的开发者工具。
+
+> 「独立开发者」和「用 AI 编程」以投稿人在表单里的勾选和说明为准，机器人不做核实。边界情况（只给 GitHub 仓库、内测、代投、团队作品、双语产品等）见 [投稿指南 · 入选标准](./CONTRIBUTING.md#入选标准提交前自查)。「📚 精选收录」是另一个区，不适用以上标准。
 
 **状态图例**　`:white_check_mark:` 在运营　`:clock8:` 开发中　`:x:` 已关闭
 
@@ -576,7 +578,7 @@
 
 ## 📚 精选收录 · 高星中文独立开发者项目 Top 99
 
-> 精选中文独立开发者的高星开源项目，GitHub 星标 ≥ 10、按 star 降序。多为经典项目/工具，与上面的社区投稿区分开，仅作发现与致敬 —— 均用普通链接列出（非 @，不打扰作者）。
+> 维护者按 GitHub 星标（≥ 10、按 star 降序）挑选的中文独立开发者高星开源项目，多为经典项目 / 工具，其中也有资源合集。**这一区只作发现与致敬，不接受投稿，也不适用上面的「入选标准」**，与「作品清单」的社区投稿区分开 —— 均用普通链接列出（非 @，不打扰作者）。
 
 <details>
 <summary>👉 <b>点击展开 Top 99（按 ⭐ 分档）</b></summary>
@@ -705,7 +707,7 @@
 
 **Vibe Coding 是什么？**　主要通过向 AI 编程工具（Cursor、Claude Code、Codex、Copilot、Trae 等）描述需求、把想法直接做成能跑的软件。
 
-**收录什么？**　中文独立开发者用 vibe coding 做的、能打开能用的产品，且介绍或界面明确面向中文用户。不收教程 / 课程 / 资源合集 / 纯代码库 / 框架 / 模板 / 纯 API / 主要面向开发者的开发者工具。
+**收录什么？**　独立 / 个人开发者借助 AI 编程做的、现在就能打开能用的成品，且中文是主要服务语言之一、没有盗版 / 账号买卖等合规问题。不收教程 / 课程 / 内容站 / 资源合集 / 纯代码库 / 框架 / 模板 / 纯 API / 主要面向开发者的开发者工具。完整标准和边界情况见 [投稿指南](./CONTRIBUTING.md#入选标准提交前自查)。
 
 **怎么投稿？**　[提 Issue 填表](../../issues/new?template=submit-project.yml)（自动审核）或发 PR（人工审核），见 [CONTRIBUTING](./CONTRIBUTING.md)。
 
@@ -713,7 +715,7 @@
 
 **被拒绝或一直「待补充」怎么办？**　按评论里列出的缺项补充即可。被拒绝并关闭的 Issue 不会再被自动评估，如果你认为判断有误，请新开一个 Issue，并在里面说明理由。
 
-**机器人会判断错吗？**　会。审核由规则检查加 GitHub Copilot 辅助判断，Copilot 会收到你的投稿文字和产品页面的公开文字摘要。判断不确定、或涉及盗版 / 账号凭据 / 博彩 / 成人等敏感类别的，不会自动处理，而是转人工复核。
+**机器人会判断错吗？**　会。审核由规则检查加 GitHub Copilot 辅助判断，Copilot 会收到你的投稿文字和产品页面的公开文字摘要。判断不确定、涉及盗版 / 账号买卖或凭据 / 博彩 / 成人等敏感类别、或疑似开发者工具的，不会自动处理，而是转人工复核。
 
 **怎么修改已收录的条目？**　请发 PR 直接修改 README。用 Issue 表单重新投稿会因为链接已收录而被判为重复。
 
@@ -726,7 +728,7 @@
 
 <br/>
 
-**Chinese Indie Vibe Coding** is a community-curated showcase of real, usable products vibe-coded by Chinese independent developers — built with AI coding tools like Cursor, Claude Code, Codex and GitHub Copilot. Websites, apps, mini-programs, desktop tools. Submit yours via a GitHub Issue (reviewed automatically once a day) or a PR (reviewed manually).
+**Chinese Indie Vibe Coding** is a community-curated showcase of real, usable products vibe-coded by Chinese independent developers — built with AI coding tools like Cursor, Claude Code, Codex and GitHub Copilot. Websites, apps, mini-programs, desktop tools. Submit yours via a GitHub Issue (reviewed automatically by a bot, usually within minutes) or a PR (reviewed manually). To be listed, a product must be usable today, made by an independent developer or a very small team with heavy AI-coding assistance, and mainly serve Chinese-speaking users; tutorials, blogs, resource lists, plain libraries and developer tools are out of scope.
 
 </details>
 
@@ -739,4 +741,4 @@
 - Issue 投稿由 GitHub Actions 里的机器人处理：有人提交 / 编辑 / 回复时自动触发（另有每 3 天一次的巡检，用于重试临时失败的投稿；没有投稿活动时几乎不运行）。流程：规则检查 → GitHub Copilot 辅助判断 → 自动写入 README 或评论反馈。实现与安全设计见 [`scripts/bot`](./scripts/bot/README.md)。PR 投稿不经过机器人。
 - 投稿指南见 [CONTRIBUTING](./CONTRIBUTING.md)；内容以 [CC0](./LICENSE) 释出。
 
-<sub>关键词：Vibe Coding · 氛围编程 · AI 编程 · 面向中文 · 面向中国独立开发者 · 中文独立开发者 · 独立开发者作品集 · 独立产品 · indie developer · Cursor · Claude Code · Codex · GitHub Copilot · 作品投稿</sub>
+<sub>关键词：Vibe Coding · 氛围编程 · AI 编程 · 面向中文 · 中文圈 · 中文独立开发者 · 独立开发者作品集 · 独立产品 · indie developer · Cursor · Claude Code · Codex · GitHub Copilot · 作品投稿</sub>
