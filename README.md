@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[TerryHank](https://github.com/TerryHank)**
+
+* :white_check_mark: [豆量单随身版](https://magpieusercontent.com/a/pomljf3aa44mpo43)：8 人拼豆课，库存 183 颗和 184 颗为什么会差一整包？填自己的色号、用量和库存，免费算出每色要补几包，拿料时逐项打勾。网页免登录，数据只在当前页计算。另有 5.90 元电脑离线版可导入多张用量表。🛠 OpenAI Codex 辅助开发、测试
+
 **[oylw85813-boop](https://github.com/oylw85813-boop)**
 
 * :clock8: [星轨邮差](https://orbital-post-play.oylw85813.chatgpt.site/)：转动轨道给每颗星星送信，12 关免费中文网页解谜，欢迎试玩并告诉我们哪一关最想再玩；可选不参加统计，成年首次玩家可自愿匿名评分。🛠 OpenAI Codex（项目方授权 AI 助手代投）
