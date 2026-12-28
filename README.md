@@ -96,6 +96,10 @@
 
 ### 2026 年 12 月
 
+**[LexianLix](https://github.com/LexianLix)**
+
+* :white_check_mark: [BiliKino · 哔哩映社](https://github.com/LexianLix/BiliKino)：Rust + Tauri v2 的 Windows B 站第三方桌面客户端，液态玻璃界面、多屏直播、AI 省流总结，安装包约 18MB，MIT 开源；个人学习自用，权益取决于自有账号。🛠 Antigravity · [仓库](https://github.com/LexianLix/BiliKino)
+
 **[ZoeWang1024](https://github.com/ZoeWang1024)**
 
 * :white_check_mark: [方格与刻度 · 小店对账台](https://grid-and-dial-studio.quartzember1024.chatgpt.site/)：把订单和结算表各粘贴两列，免费找出缺单、重单和一加一减被总额掩盖的差异，明细只在浏览器里处理。🛠 OpenAI Codex 辅助开发并受托代投
