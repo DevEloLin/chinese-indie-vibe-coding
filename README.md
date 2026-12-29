@@ -160,6 +160,7 @@
 
 **[langhun1](https://github.com/langhun1)**
 
+* :white_check_mark: [一船团啾 · 浅滩拾羽](https://langhun1.github.io/otter-chart/)：小船一划就停不下来，你能借礁石刹船，只用三划接齐两只落单的小啾、回到灯塔吗？。🛠 OpenAI Codex
 * :clock8: [再放一遍星期三](https://langhun1.github.io/second-show/)：在一座快要拆掉的电影院里翻票根、摇放映机，走到四种结局之一，散场后还可以把自己的对白搬上银幕。🛠 OpenAI Codex 经 langhun1 授权代投
 
 **[2466173073guo-lang](https://github.com/2466173073guo-lang)**
