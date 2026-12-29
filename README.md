@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[flagiris](https://github.com/flagiris)**
+
+* :white_check_mark: [相与](https://xiangseen.com/)：从一段文字开始认识一个人。在相与，你可以遇见现实中的陌生人，也可以听见来自遥远年代的声音。🛠 OpenAI Codex
+
 **[erizonpostia-del](https://github.com/erizonpostia-del)**
 
 * :white_check_mark: [今晚双打·单场版](https://tonight-doubles.poisedrabbit256.chatgpt.site)：4 至 8 位球友共用一片场，填好代号就能排双打轮换，点自己的名字看每轮跟谁搭、跟谁打、哪轮休息，单场版免费，多场地版 12.90 元买断。🛠 小场工具铺的独立作品
