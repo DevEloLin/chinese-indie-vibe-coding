@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[chendaleiQ](https://github.com/chendaleiQ)**
+
+* :white_check_mark: [爆护指数](https://baohu.opentunnel.asia/)：选好钓点和目标鱼，比较鲫鱼、鲤鱼等 10 种淡水鱼未来 7 天适合出钓的连续 3 小时，收竿后连空军也能记下来，和当时的预报对照。🛠 Codex
+
 **[taohanzhuo](https://github.com/taohanzhuo)**
 
 * :clock8: [双轨字幕对照](https://dual-cue-check.cloud-observer.chatgpt.site)：交片前把原文和译文两份 SRT 导入浏览器，逐条找出可能漏译的原句、对不上的数字和时间轴差异，可在本机改完导出，每份限 200 条。🛠 Codex（开发、测试与授权代投）
