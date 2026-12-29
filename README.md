@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[McCray7](https://github.com/McCray7)**
+
+* :white_check_mark: [毛利尺](https://zhupiaoqing.mccray7.chatgpt.site/margin)：电商卖家填入成本、投放和平台费率，就能按每单想留下的金额反推商家券上限，单品免登录免费试算，另有批量比较两套活动方案的付费离线版。🛠 个人使用 OpenAI Codex 辅助开发和测试
+
 **[hdxdfff](https://github.com/hdxdfff)**
 
 * :white_check_mark: [Agent Link 交接挑战](https://agent-link-challenge.tiny-hippo-4703.chatgpt.site/?lang=zh)：AI 发报告超时了，要再发一遍吗？用手机答三题，在浏览器里验证一张收件回执，再把同一场景交给 AI，比比谁会重复发送。🛠 Codex 实现了中英文答题、计分、浏览器验签和分享功能
