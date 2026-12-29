@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[jinjp375662293-sys](https://github.com/jinjp375662293-sys)**
+
+* :white_check_mark: [RowKnit 织表](https://jinjp375662293-sys.github.io/rowknit/)：把多家门店的 Excel 和 CSV 日报拖进浏览器，按订单号找出重复行，逐格核对不同的金额，再把汇总表和带原始行号的重复明细一起导出，全程无需上传文件。🛠 Codex（用于开发、测试及协助投稿） · [仓库](https://github.com/jinjp375662293-sys/rowknit)
+
 **[xialeizhou77](https://github.com/xialeizhou77)**
 
 * :white_check_mark: [XPilot](https://xpilot.one/)：用 7 个实时榜单拆解 X（Twitter）每小时传播速度与低粉爆款，搭配跨榜创作台、24 套开头钩子填空台以及本地高级搜索和 280 加权字数计算器。🛠 Codex / Antigravity · [仓库](https://github.com/xialeizhou77/xpilot-site)
