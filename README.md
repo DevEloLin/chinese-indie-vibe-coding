@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[erizonpostia-del](https://github.com/erizonpostia-del)**
+
+* :white_check_mark: [今晚双打·单场版](https://tonight-doubles.poisedrabbit256.chatgpt.site)：4 至 8 位球友共用一片场，填好代号就能排双打轮换，点自己的名字看每轮跟谁搭、跟谁打、哪轮休息，单场版免费，多场地版 12.90 元买断。🛠 小场工具铺的独立作品
+
 **[McCray7](https://github.com/McCray7)**
 
 * :white_check_mark: [毛利尺](https://zhupiaoqing.mccray7.chatgpt.site/margin)：电商卖家填入成本、投放和平台费率，就能按每单想留下的金额反推商家券上限，单品免登录免费试算，另有批量比较两套活动方案的付费离线版。🛠 个人使用 OpenAI Codex 辅助开发和测试
