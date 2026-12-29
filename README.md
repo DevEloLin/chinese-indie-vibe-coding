@@ -98,6 +98,14 @@
 
 ### 2026 年 12 月
 
+**[sinclairr049310](https://github.com/sinclairr049310)**
+
+* :white_check_mark: [掌声到场](https://zhuankuai.com/o/bread/unpCadBs)：中文年会离线抽奖工具，按编号区分同名同事，临时加奖只从未中奖名单里抽，缺席只补对应名额；12 人可免费彩排，2,000 人完整版 19.90 元买断。🛠 OpenAI Codex（界面与离线逻辑、Excel 导入导
+
+**[liuguolai](https://github.com/liuguolai)**
+
+* :white_check_mark: [扫码枪键盘自检](https://waycheck-labs.xiayi-3251.chatgpt.site/barcode-scanner-test?lang=zh)：盘点前用扫码枪扫两次测试标签，就能看到货号开头的零有没有丢、结束键是回车还是 Tab，以及两次输入是否相同，免费免登录，条码不上传。🛠 WayCheck Labs 独立作品
+
 **[flagiris](https://github.com/flagiris)**
 
 * :white_check_mark: [相与](https://xiangseen.com/)：从一段文字开始认识一个人。在相与，你可以遇见现实中的陌生人，也可以听见来自遥远年代的声音。🛠 OpenAI Codex
