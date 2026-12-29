@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[xialeizhou77](https://github.com/xialeizhou77)**
+
+* :white_check_mark: [XPilot](https://xpilot.one/)：用 7 个实时榜单拆解 X（Twitter）每小时传播速度与低粉爆款，搭配跨榜创作台、24 套开头钩子填空台以及本地高级搜索和 280 加权字数计算器。🛠 Codex / Antigravity · [仓库](https://github.com/xialeizhou77/xpilot-site)
+
 **[bearea](https://github.com/bearea)**
 
 * :white_check_mark: [Glean 拾臻](https://bearea.github.io/Glean/zh.html)：自托管语音笔记，搜一句话就能回听会议原声，展开「每日回响」能看到当时约好的事后来做得怎么样，Codex 和 Claude Code 也能查同一份记录。🛠 OpenAI Codex · [仓库](https://github.com/bearea/Glean)
