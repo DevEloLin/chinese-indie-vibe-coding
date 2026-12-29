@@ -480,6 +480,7 @@
 
 **[1851331388w-cpu](https://github.com/1851331388w-cpu)**
 
+* :white_check_mark: [送货单工作台](https://chenchen-tools.cuddlydecor1025.chatgpt.site/)：把一张 Excel 或 CSV 商品明细表按单号分开，在浏览器里免费生成最多 100 份可编辑的 Word 送货单，支持逐单预览和打包下载，另提供可选的订单对账脚本定制（¥299/项目）。🛠 陈陈的独立作品
 * :white_check_mark: [订单表合并器](https://xiaostarfire.com/creators/chenchen-tools/products/excel-order-merge/)：同一笔订单门店记了 59 元，仓库记了 66 元，合并 Excel 时按订单号和 SKU 去重，把金额冲突、文件名和原行号另列一张表，方便回查。🛠 Codex
 
 **[lizhongyue248](https://github.com/lizhongyue248)**
