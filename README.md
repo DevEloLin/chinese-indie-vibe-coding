@@ -204,6 +204,7 @@
 
 **[sen2450yang](https://github.com/sen2450yang)**
 
+* :white_check_mark: [换家寄 · 快递月结试算](https://sen2450yang.github.io/parcel-break-even/)：填两份快递报价，免费算出月保底和固定费让哪家从第几票开始更便宜，另有按地区和重量逐票计算的付费 Excel 离线版。🛠 LedgerLensLab 使用 OpenAI Codex
 * :white_check_mark: [夜市换班](https://sen2450yang.github.io/night-market-memory/)：年会投屏记住十二个摊位，熄灯后找出谁换了货，全场举纸牌作答，三题免费玩，另有 29.90 元的 72 题离线分队计分版。🛠 OpenAI Codex（受账号持有人委托开发、测试和代投）
 
 **[limengfanqq](https://github.com/limengfanqq)**
