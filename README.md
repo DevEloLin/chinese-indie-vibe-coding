@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[liuguolai](https://github.com/liuguolai)**
+
+* :white_check_mark: [扫码枪键盘自检](https://waycheck-labs.xiayi-3251.chatgpt.site/barcode-scanner-test?lang=zh)：盘点前用扫码枪扫两次测试标签，就能看到货号开头的零有没有丢、结束键是回车还是 Tab，以及两次输入是否相同，免费免登录，条码不上传。🛠 WayCheck Labs 独立作品
+
 **[erizonpostia-del](https://github.com/erizonpostia-del)**
 
 * :white_check_mark: [今晚双打·单场版](https://tonight-doubles.poisedrabbit256.chatgpt.site)：4 至 8 位球友共用一片场，填好代号就能排双打轮换，点自己的名字看每轮跟谁搭、跟谁打、哪轮休息，单场版免费，多场地版 12.90 元买断。🛠 小场工具铺的独立作品
