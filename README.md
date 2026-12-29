@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[niukousong](https://github.com/niukousong)**
+
+* :clock8: [泡泡鱼塘 · Bubble Pond](https://paperboat-pond-k7v3.tastymalt16.chatgpt.site/trailer/zh)：给纸上的鱼画一条尾巴，教它打招呼，带它穿过水幕去像素海寻宝，空手回塘也有鱼来接你。中文网页试玩，短片下点「画一条鱼」就能玩。🛠 OpenAI Codex、ChatGPT
+
 **[summershen09-bot](https://github.com/summershen09-bot)**
 
 * :white_check_mark: [箱算 · 外贸装箱与运费试算](https://xiangsuankit.summershen09.chatgpt.site/)：免费试算单款商品怎么分箱更省，切换模拟封箱高度，看看为什么两箱各高 1 毫米会多花 8 元运费，另有 399 元离线定制。🛠 OpenAI Codex 辅助开发和测试
