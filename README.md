@@ -100,7 +100,7 @@
 
 **[zzkws](https://github.com/zzkws)**
 
-* :white_check_mark: [水滴·五国舰阵](https://droplet-fleet.zzkws.chatgpt.site/)：免费的中文 3D 网页游戏，在电脑上用键鼠驾驭一枚水滴穿过 300 艘战舰，打完能跟着拦截你的战机重看同一局。🛠 OpenAI Codex（Three.js 舰阵、飞行控制、 · [仓库](https://github.com/zzkws/droplet-fleet)
+* :white_check_mark: [水滴·五国舰阵](https://droplet-fleet.zzkws.chatgpt.site/)：免费的中文 3D 网页游戏，在电脑上用键鼠驾驭一枚水滴穿过 300 艘战舰，打完能跟着拦截你的战机重看同一局。🛠 OpenAI Codex · [仓库](https://github.com/zzkws/droplet-fleet)
 
 **[sinclairr049310](https://github.com/sinclairr049310)**
 
