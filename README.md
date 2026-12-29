@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[summershen09-bot](https://github.com/summershen09-bot)**
+
+* :white_check_mark: [箱算 · 外贸装箱与运费试算](https://xiangsuankit.summershen09.chatgpt.site/)：免费试算单款商品怎么分箱更省，切换模拟封箱高度，看看为什么两箱各高 1 毫米会多花 8 元运费，另有 399 元离线定制。🛠 OpenAI Codex 辅助开发和测试
+
 **[renfeiyu607-afk](https://github.com/renfeiyu607-afk)**
 
 * :white_check_mark: [圆桌 Rando](https://www.randoai.cv)：多角色 AI 圆桌讨论：把一个待决策的问题交给多个不同立场的 AI 角色互相挑刺、辩论，再汇总分歧、风险与可执行建议，每天免费 150 额度
