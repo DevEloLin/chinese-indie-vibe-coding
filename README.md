@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[taohanzhuo](https://github.com/taohanzhuo)**
+
+* :clock8: [双轨字幕对照](https://dual-cue-check.cloud-observer.chatgpt.site)：交片前把原文和译文两份 SRT 导入浏览器，逐条找出可能漏译的原句、对不上的数字和时间轴差异，可在本机改完导出，每份限 200 条。🛠 Codex（开发、测试与授权代投）
+
 **[jinjp375662293-sys](https://github.com/jinjp375662293-sys)**
 
 * :white_check_mark: [RowKnit 织表](https://jinjp375662293-sys.github.io/rowknit/)：把多家门店的 Excel 和 CSV 日报拖进浏览器，按订单号找出重复行，逐格核对不同的金额，再把汇总表和带原始行号的重复明细一起导出，全程无需上传文件。🛠 Codex（用于开发、测试及协助投稿） · [仓库](https://github.com/jinjp375662293-sys/rowknit)
