@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[hdxdfff](https://github.com/hdxdfff)**
+
+* :white_check_mark: [Agent Link 交接挑战](https://agent-link-challenge.tiny-hippo-4703.chatgpt.site/?lang=zh)：AI 发报告超时了，要再发一遍吗？用手机答三题，在浏览器里验证一张收件回执，再把同一场景交给 AI，比比谁会重复发送。🛠 Codex 实现了中英文答题、计分、浏览器验签和分享功能
+
 **[niukousong](https://github.com/niukousong)**
 
 * :clock8: [泡泡鱼塘 · Bubble Pond](https://paperboat-pond-k7v3.tastymalt16.chatgpt.site/trailer/zh)：给纸上的鱼画一条尾巴，教它打招呼，带它穿过水幕去像素海寻宝，空手回塘也有鱼来接你。中文网页试玩，短片下点「画一条鱼」就能玩。🛠 OpenAI Codex、ChatGPT
