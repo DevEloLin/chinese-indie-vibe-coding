@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[zzkws](https://github.com/zzkws)**
+
+* :white_check_mark: [水滴·五国舰阵](https://droplet-fleet.zzkws.chatgpt.site/)：免费的中文 3D 网页游戏，在电脑上用键鼠驾驭一枚水滴穿过 300 艘战舰，打完能跟着拦截你的战机重看同一局。🛠 OpenAI Codex（Three.js 舰阵、飞行控制、 · [仓库](https://github.com/zzkws/droplet-fleet)
+
 **[sinclairr049310](https://github.com/sinclairr049310)**
 
 * :white_check_mark: [掌声到场](https://zhuankuai.com/o/bread/unpCadBs)：中文年会离线抽奖工具，按编号区分同名同事，临时加奖只从未中奖名单里抽，缺席只补对应名额；12 人可免费彩排，2,000 人完整版 19.90 元买断。🛠 OpenAI Codex（界面与离线逻辑、Excel 导入导
