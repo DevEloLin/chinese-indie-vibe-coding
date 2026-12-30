@@ -294,6 +294,7 @@
 
 **[Dante9k](https://github.com/Dante9k)**
 
+* :white_check_mark: [PackDelta 同量比价](https://dante9k.github.io/packdelta/)：同样每袋 500 克，12 袋 120 元换成 10 袋 114 元，每公斤反而贵了 14%。填入两种包装的价格、规格和月用量，就能看出家里或小店每月多花多少钱，支持离线计算和导出 CSV。🛠 Codex
 * :clock8: [帧笺 FrameNote](https://dante9k.github.io/framenote-offline/)：剪完片，在本地检查 SRT 和 VTT 字幕有没有重叠、闪得太快或一行太长，先对比时间轴再修复。免费体验版可编辑内置样例，离线完整版支持批量导入、ZIP 导出和 CSV 检查报告，拟一次性 29 元，现仅接受咨询。🛠 Codex
 
 **[qiaoshouqing](https://github.com/qiaoshouqing)**
