@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[FredrickUnderwood](https://github.com/FredrickUnderwood)**
+
+* :white_check_mark: [Agent Utopia](https://agent-utopia.com/aut-web/handoff.html?lang=zh)：把改过的文件和当时的决定存在同一个项目里，隔天换人或换 AI 接手，也能看出客户名单的哪一版核对过、哪一步还在等确认。🛠 Codex
+
 **[KKCHANNEL-kk](https://github.com/KKCHANNEL-kk)**
 
 * :white_check_mark: [留影特快](https://www.kkagentos.cn/rail/)：给 1 到 9 张照片写旁白，坐一趟窗边有橘猫的像素列车，到站带走盖章车票和竖屏短片，照片在本机处理。🛠 Codex
