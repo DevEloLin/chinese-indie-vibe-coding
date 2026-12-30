@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[KKCHANNEL-kk](https://github.com/KKCHANNEL-kk)**
+
+* :white_check_mark: [留影特快](https://www.kkagentos.cn/rail/)：给 1 到 9 张照片写旁白，坐一趟窗边有橘猫的像素列车，到站带走盖章车票和竖屏短片，照片在本机处理。🛠 Codex
+
 **[hihilll](https://github.com/hihilll)**
 
 * :white_check_mark: [Order Match](https://hihilll.github.io/order-match/zh.html)：同一笔订单分两次付清，另两单一笔少收、一笔多收，Order Match 能在本地逐单标出差额和分笔记录，中文版免费开源，下载一个 HTML 文件就能离线对账。🛠 Codex 参与开发、测试和中文界面制作 · [仓库](https://github.com/hihilll/order-match)
