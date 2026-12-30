@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[hihilll](https://github.com/hihilll)**
+
+* :white_check_mark: [Order Match](https://hihilll.github.io/order-match/zh.html)：同一笔订单分两次付清，另两单一笔少收、一笔多收，Order Match 能在本地逐单标出差额和分笔记录，中文版免费开源，下载一个 HTML 文件就能离线对账。🛠 Codex 参与开发、测试和中文界面制作 · [仓库](https://github.com/hihilll/order-match)
+
 **[Cedar15243](https://github.com/Cedar15243)**
 
 * :white_check_mark: [电商订单自查台](https://gist.github.com/Cedar15243/58b600680f357c84262612df0118ba97)：同一订单通知来了两次？卖家下载 ZIP 解压后，用浏览器打开 order-audit.html，免费离线比对采购单号、SKU 和运单回传，区分通知重发与疑似重复采购（限一单一款单规格、一个包裹。🛠 Codex（开发、测试与说明编写）
