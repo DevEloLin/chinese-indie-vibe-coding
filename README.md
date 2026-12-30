@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[Cedar15243](https://github.com/Cedar15243)**
+
+* :white_check_mark: [电商订单自查台](https://gist.github.com/Cedar15243/58b600680f357c84262612df0118ba97)：同一订单通知来了两次？卖家下载 ZIP 解压后，用浏览器打开 order-audit.html，免费离线比对采购单号、SKU 和运单回传，区分通知重发与疑似重复采购（限一单一款单规格、一个包裹。🛠 Codex（开发、测试与说明编写）
+
 **[yln20201314](https://github.com/yln20201314)**
 
 * :white_check_mark: [台序](https://zhuankuai.com/o/bread/uRkXwgJO)：年会主持人粘贴流程就能离线分段倒计时，超时不跳段，观众版 PDF 自动隐去工作备注（可免费演示，标准版 9.90 元买断）。🛠 OpenAI Codex（受账号持有人委托开发、测试并代投）
