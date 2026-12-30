@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[yln20201314](https://github.com/yln20201314)**
+
+* :white_check_mark: [台序](https://zhuankuai.com/o/bread/uRkXwgJO)：年会主持人粘贴流程就能离线分段倒计时，超时不跳段，观众版 PDF 自动隐去工作备注（可免费演示，标准版 9.90 元买断）。🛠 OpenAI Codex（受账号持有人委托开发、测试并代投）
+
 **[zzkws](https://github.com/zzkws)**
 
 * :white_check_mark: [水滴·五国舰阵](https://droplet-fleet.zzkws.chatgpt.site/)：免费的中文 3D 网页游戏，在电脑上用键鼠驾驭一枚水滴穿过 300 艘战舰，打完能跟着拦截你的战机重看同一局。🛠 OpenAI Codex（Three.js 舰阵、飞行控制、 · [仓库](https://github.com/zzkws/droplet-fleet)
