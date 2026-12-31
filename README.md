@@ -100,6 +100,7 @@
 
 **[a638011](https://github.com/a638011)**
 
+* :white_check_mark: [Excel 分表防错助手](https://zhuankuai.com/o/bread/u2JyoqXXC)：两张 Excel 名单人数都对，仍可能有人被分错部门。用总表里的唯一编号逐行核对，能查出串组、漏行和禁发列。电脑离线使用，免费版可核对两张小表，9.90 元买断版支持批量拆表和导出报告。🛠 OpenAI Codex 辅助开发与测试
 * :white_check_mark: [年会大屏计分与主持台](https://zhuankuai.com/o/bread/uJ7dN7mOi)：年会抢答把分加错了队，主持人可撤销上一笔，再给正确的队加分。Windows 电脑离线运行，两队单轮免费，9.90 元买断版支持 2 至 12 队分轮计分、独立投屏和赛果导出。🛠 OpenAI Codex 辅助开发与离线测试
 
 **[mengxiangsama](https://github.com/mengxiangsama)**
