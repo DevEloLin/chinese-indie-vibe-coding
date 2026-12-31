@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[mengxiangsama](https://github.com/mengxiangsama)**
+
+* :white_check_mark: [知页 · 售后闯关](https://zhiye-replies.sugary-dace-4022.chatgpt.site/game)：鞋子不合脚，签收第八天还能退吗？在像素鞋服店接待 5 位顾客，选出合适的售后答复，打烊时复盘错题，还能查阅 20 条示例话术。🛠 Codex
+
 **[xravitycapital](https://github.com/xravitycapital)**
 
 * :white_check_mark: [小令 Tinymand](https://xravity.xyz/tinymand/zh-hans/)：小令把 AI 写好的周报脚本等本地工具放到 Mac 菜单栏和 Windows 托盘，选个项目扫描一次，核对后存成「合并周报」按键，下周就能点开。🛠 Codex（AI 辅助开发与投稿）
