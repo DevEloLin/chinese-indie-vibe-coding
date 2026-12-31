@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[et1562864403](https://github.com/et1562864403)**
+
+* :white_check_mark: [Barcode Tally 條碼盤點表](https://etorchard-csv.activecherry16.chatgpt.site/barcode-count/tw/)：用 Shopify 商品 CSV 核對掃碼紀錄，同款商品貼新舊兩種條碼也能合計，一碼對到多款就先標出，免費下載各 SKU 的實盤數量。🛠 OpenAI Codex（ET Orchard Tools
+
 **[whm8016](https://github.com/whm8016)**
 
 * :white_check_mark: [TallyDiff 订单对账](https://tallydiff-lite.stirringquince16.chatgpt.site/?lang=zh)：给网店卖家逐单核对订单和收款，两张表合计都是 569 元，打开样例就能看出哪笔少收了 5 元、哪笔分两次到账。CSV 每表 500 行以内免费，文件在浏览器本地处理，离线 Excel 版 9 美元买断。🛠 OpenAI Codex 参与开发、测试和发布
