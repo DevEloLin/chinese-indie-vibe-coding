@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[menucciperch871-cmd](https://github.com/menucciperch871-cmd)**
+
+* :white_check_mark: [限重压图](https://fit-pixels-desk.chicladle32.chatgpt.site/)：给报名照、商品图设定每张的 KB 上限，在本机一次检查最多 30 张，只打包达标的图片，附 CSV 清单，可下载离线使用。🛠 Codex（AI 辅助开发与测试
+
 **[et1562864403](https://github.com/et1562864403)**
 
 * :white_check_mark: [Barcode Tally 條碼盤點表](https://etorchard-csv.activecherry16.chatgpt.site/barcode-count/tw/)：用 Shopify 商品 CSV 核對掃碼紀錄，同款商品貼新舊兩種條碼也能合計，一碼對到多款就先標出，免費下載各 SKU 的實盤數量。🛠 OpenAI Codex（ET Orchard Tools
