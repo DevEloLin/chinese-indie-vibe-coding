@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[guoxiaoyu249-ops](https://github.com/guoxiaoyu249-ops)**
+
+* :white_check_mark: [折光会务打印台](https://mbd.pub/o/bread/YZaakp5ybQ==)：粘贴一份名单，离线排出年会折叠桌牌、奖状和主持手卡。读音只印在手卡上，临时改名可按页补印。Windows 电脑端，9.90 元一次购买。🛠 Codex 负责离线页面、打印排版和测试
+
 **[menucciperch871-cmd](https://github.com/menucciperch871-cmd)**
 
 * :white_check_mark: [门前客流](https://doorway-flow-lab.chicladle32.chatgpt.site/)：同样 7 次门前经过，为什么进店数从 4 变 3？拖动门宽、回放每次过线，也能在本机导入匿名轨迹 CSV 核对并导出明细。🛠 Codex（AI 辅助开发和测试
