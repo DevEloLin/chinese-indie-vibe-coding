@@ -100,6 +100,7 @@
 
 **[menucciperch871-cmd](https://github.com/menucciperch871-cmd)**
 
+* :white_check_mark: [门前客流](https://doorway-flow-lab.chicladle32.chatgpt.site/)：同样 7 次门前经过，为什么进店数从 4 变 3？拖动门宽、回放每次过线，也能在本机导入匿名轨迹 CSV 核对并导出明细。🛠 Codex（AI 辅助开发和测试
 * :white_check_mark: [限重压图](https://fit-pixels-desk.chicladle32.chatgpt.site/)：给报名照、商品图设定每张的 KB 上限，在本机一次检查最多 30 张，只打包达标的图片，附 CSV 清单，可下载离线使用。🛠 Codex（AI 辅助开发与测试
 
 **[et1562864403](https://github.com/et1562864403)**
