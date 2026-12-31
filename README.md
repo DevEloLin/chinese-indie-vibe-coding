@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[xravitycapital](https://github.com/xravitycapital)**
+
+* :white_check_mark: [小令 Tinymand](https://xravity.xyz/tinymand/zh-hans/)：小令把 AI 写好的周报脚本等本地工具放到 Mac 菜单栏和 Windows 托盘，选个项目扫描一次，核对后存成「合并周报」按键，下周就能点开。🛠 Codex（AI 辅助开发与投稿）
+
 **[FredrickUnderwood](https://github.com/FredrickUnderwood)**
 
 * :white_check_mark: [Agent Utopia](https://agent-utopia.com/aut-web/handoff.html?lang=zh)：把改过的文件和当时的决定存在同一个项目里，隔天换人或换 AI 接手，也能看出客户名单的哪一版核对过、哪一步还在等确认。🛠 Codex
