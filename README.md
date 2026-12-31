@@ -108,6 +108,7 @@
 
 **[a638011](https://github.com/a638011)**
 
+* :white_check_mark: [ParcelBench 跨境运费试算器](https://zhuankuai.com/o/bread/u00kh7JZu)：给外贸团队核对运费的离线工具。输入箱规、重量和费率，比较逐箱与整票计费。英文界面，附中文操作指引。单箱免费，多箱版 19.90 元买断。🛠 OpenAI Codex 辅助开发与测试
 * :white_check_mark: [工程收支与回款表](https://zhuankuai.com/o/bread/u4YbM8kx)：给同时跑几个工地的项目经办人用。按工地分别计算到期未收，再汇总，避免一处超收掩盖另一处欠款。电脑离线手工录入，单项目免费，19.90 元买断版支持最多 50 个项目、备份和 CSV 导出。🛠 OpenAI Codex 辅助开发与测试
 * :white_check_mark: [翻面词卡与错词复练](https://zhuankuai.com/o/bread/uk1dFGP21)：粘贴自己的词语和释义，按空格翻面，标记没记住的词，下一轮只练这几张。电脑离线使用，免费版每组 12 张，9.90 元买断版可把错词印成默写卷，答案另起一页。🛠 OpenAI Codex 辅助开发与测试
 * :white_check_mark: [Excel 分表防错助手](https://zhuankuai.com/o/bread/u2JyoqXXC)：两张 Excel 名单人数都对，仍可能有人被分错部门。用总表里的唯一编号逐行核对，能查出串组、漏行和禁发列。电脑离线使用，免费版可核对两张小表，9.90 元买断版支持批量拆表和导出报告。🛠 OpenAI Codex 辅助开发与测试
