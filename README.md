@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[whm8016](https://github.com/whm8016)**
+
+* :white_check_mark: [TallyDiff 订单对账](https://tallydiff-lite.stirringquince16.chatgpt.site/?lang=zh)：给网店卖家逐单核对订单和收款，两张表合计都是 569 元，打开样例就能看出哪笔少收了 5 元、哪笔分两次到账。CSV 每表 500 行以内免费，文件在浏览器本地处理，离线 Excel 版 9 美元买断。🛠 OpenAI Codex 参与开发、测试和发布
+
 **[a638011](https://github.com/a638011)**
 
 * :white_check_mark: [工程收支与回款表](https://zhuankuai.com/o/bread/u4YbM8kx)：给同时跑几个工地的项目经办人用。按工地分别计算到期未收，再汇总，避免一处超收掩盖另一处欠款。电脑离线手工录入，单项目免费，19.90 元买断版支持最多 50 个项目、备份和 CSV 导出。🛠 OpenAI Codex 辅助开发与测试
