@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[Zhkey](https://github.com/Zhkey)**
+
+* :white_check_mark: [对单簿](https://duidanbu.zhkey12.chatgpt.site/)：给小店经营者用的免费 Excel 对账工具，在本机核对订单与到账两张表，扣除退款和手续费，找出互相抵消的差额与同号多笔，可导出带原行号的复核清单。🛠 OpenAI Codex
+
 **[hxy-0214](https://github.com/hxy-0214)**
 
 * :white_check_mark: [排排章](https://pin-parade.able-civet-1129.chatgpt.site/?lang=zh)：痛包里能排下几枚徽章？输入展示窗和徽章的尺寸，比较三种排法，免费导出 1∶1 的 A4 定位纸样。🛠 Codex · Gemini
