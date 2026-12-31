@@ -411,6 +411,7 @@
 
 **[efancyllc](https://github.com/efancyllc)**
 
+* :white_check_mark: [春节红包配钞单](https://bonus-card-calendar.reassuringpineapple64.chatgpt.site/lunar-new-year-red-envelope-calculator)：在美国过年，4 个 $28 红包各放一张 $10 礼卡，再备 2 个 $8 现金红包，去银行换哪几种钞票？按每包单独配钞，银行没有两美元钞票也能重算，换钞单和自用装袋清单分开打印。🛠 Codex 开发
 * :white_check_mark: [供应商交期确认](https://invoice-row-check.reassuringpineapple64.chatgpt.site/po-date-check-zh)：上周说 2 月 2 日发货，今天说 2 月 9 日到货，算延期一周吗？外贸跟单员可免费对照两次回复，分清发货和到货，复制中英文确认邮件，另可付费定制 Excel 跟进表。🛠 Codex、Claude Code
 * :white_check_mark: [Photo Time Check](https://photo-time-check.reassuringpineapple64.chatgpt.site/google-takeout-json-zh)：从 Google 相册搬家时，在浏览器本地核对照片和 JSON，选洛杉矶或上海等 19 个城市对照日期，遇到重名冲突先标出来。中文界面，检查和导出免费，另有可选的 39 美元书面试导方案。🛠 Codex、Claude Code（EFANCY LLC 开
 
