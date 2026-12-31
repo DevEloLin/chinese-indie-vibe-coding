@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[kinglongxxx](https://github.com/kinglongxxx)**
+
+* :white_check_mark: [FeedLatch 库存对表](https://feedlatch.pages.dev/zh)：店铺在本机比对两份库存表，按仓库查漏盘、盘亏和盘盈，或在导入前查供应商调价与库存清零，免费导出中文清单，英文离线商用套件另购。🛠 Codex（产品开发、中文界面、测试和经授权代投） · [仓库](https://github.com/kinglongxxx/feedlatch)
+
 **[Mattenhaim](https://github.com/Mattenhaim)**
 
 * :white_check_mark: [对单簿](https://zhuankuai.com/o/bread/uky9cMzIV)：两家店都有订单 00006？在电脑浏览器里用「门店＋单号」离线核对应收和到账两份 CSV，查漏单、重号和差额，可回查原表行号。限同币种逐笔核对，不直接读 XLSX。6.90 元买断。🛠 使用 OpenAI Codex 开发和测试中文离线网页
