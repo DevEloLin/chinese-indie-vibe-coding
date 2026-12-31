@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[Zhkey](https://github.com/Zhkey)**
+
+* :white_check_mark: [对单簿](https://duidanbu.zhkey12.chatgpt.site/)：给小店经营者用的免费 Excel 对账工具，在本机核对订单与到账两张表，扣除退款和手续费，找出互相抵消的差额与同号多笔，可导出带原行号的复核清单。🛠 OpenAI Codex
+
 **[kinglongxxx](https://github.com/kinglongxxx)**
 
 * :white_check_mark: [FeedLatch 库存对表](https://feedlatch.pages.dev/zh)：店铺在本机比对两份库存表，按仓库查漏盘、盘亏和盘盈，或在导入前查供应商调价与库存清零，免费导出中文清单，英文离线商用套件另购。🛠 Codex（产品开发、中文界面、测试和经授权代投） · [仓库](https://github.com/kinglongxxx/feedlatch)
