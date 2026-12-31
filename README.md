@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[Mattenhaim](https://github.com/Mattenhaim)**
+
+* :white_check_mark: [对单簿](https://zhuankuai.com/o/bread/uky9cMzIV)：两家店都有订单 00006？在电脑浏览器里用「门店＋单号」离线核对应收和到账两份 CSV，查漏单、重号和差额，可回查原表行号。限同币种逐笔核对，不直接读 XLSX。6.90 元买断。🛠 使用 OpenAI Codex 开发和测试中文离线网页
+
 **[guoxiaoyu249-ops](https://github.com/guoxiaoyu249-ops)**
 
 * :white_check_mark: [折光会务打印台](https://mbd.pub/o/bread/YZaakp5ybQ==)：粘贴一份名单，离线排出年会折叠桌牌、奖状和主持手卡。读音只印在手卡上，临时改名可按页补印。Windows 电脑端，9.90 元一次购买。🛠 Codex 负责离线页面、打印排版和测试
