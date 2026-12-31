@@ -98,6 +98,10 @@
 
 ### 2026 年 12 月
 
+**[a638011](https://github.com/a638011)**
+
+* :white_check_mark: [年会大屏计分与主持台](https://zhuankuai.com/o/bread/uJ7dN7mOi)：年会抢答把分加错了队，主持人可撤销上一笔，再给正确的队加分。Windows 电脑离线运行，两队单轮免费，9.90 元买断版支持 2 至 12 队分轮计分、独立投屏和赛果导出。🛠 OpenAI Codex 辅助开发与离线测试
+
 **[mengxiangsama](https://github.com/mengxiangsama)**
 
 * :white_check_mark: [知页 · 售后闯关](https://zhiye-replies.sugary-dace-4022.chatgpt.site/game)：鞋子不合脚，签收第八天还能退吗？在像素鞋服店接待 5 位顾客，选出合适的售后答复，打烊时复盘错题，还能查阅 20 条示例话术。🛠 Codex
