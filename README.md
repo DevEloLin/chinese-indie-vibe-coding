@@ -98,6 +98,10 @@
 
 ### 2027 年 1 月
 
+**[Dreamt-Deer-Waking-Fish](https://github.com/Dreamt-Deer-Waking-Fish)**
+
+* :white_check_mark: [半格分卷](https://ground-citrus-vk9r.here.now/)：粘贴课堂练习，下载可编辑的 A、B 卷和教师表，换过选项还能反查对应的原题（免登录免费出 8 题，400 题离线版一次 4.90 元）。🛠 Codex（账号持有人委托开发、测试和代投）
+
 **[kingnik10](https://github.com/kingnik10)**
 
 * :white_check_mark: [锅边见个面](https://guobianjian.cn/)：把一桌家常菜拍成能按食材查找的微信菜库，没想好吃什么时，还能请饭友从做过的菜里推荐。🛠 OpenAI Codex
