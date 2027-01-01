@@ -277,7 +277,7 @@
 
 **[xianliflc](https://github.com/xianliflc)**
 
-* :white_check_mark: [移植游戏](https://xianliflc.github.io/java_port_games/)：老 Java 手机游戏打开网页就能玩：不只是移植，还修原版缺陷、优化画面和操作、增加新内容，每天更新。免费，含原版素材的非官方项目。🛠 Claude、Grok
+* :white_check_mark: [移植游戏](https://xianliflc.github.io/java_port_games/)：老 Java 手机游戏多平台移植版（Windows、macOS、Linux、Android、网页），可下载也可在线玩：不只是移植，还修原版缺陷、优化画面和操作、增加新内容，每天更新。免费，含原版素材的非官方项目。🛠 Claude、Grok
 
 **[parseLong](https://github.com/parseLong)**
 
