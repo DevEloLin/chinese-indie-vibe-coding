@@ -96,6 +96,12 @@
 
 > 社区投稿，**最新在上**。你的下一个作品，就在这条时间线上。
 
+### 2027 年 1 月
+
+**[kingnik10](https://github.com/kingnik10)**
+
+* :white_check_mark: [锅边见个面](https://guobianjian.cn/)：把一桌家常菜拍成能按食材查找的微信菜库，没想好吃什么时，还能请饭友从做过的菜里推荐。🛠 OpenAI Codex
+
 ### 2026 年 12 月
 
 **[Zhkey](https://github.com/Zhkey)**
