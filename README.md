@@ -98,6 +98,14 @@
 
 ### 2027 年 1 月
 
+**[YuanZTN](https://github.com/YuanZTN)**
+
+* :white_check_mark: [Pair Board 国际象棋双人题卡](https://chess-pair-board.netlify.app/zh/)：粘贴一个国际象棋局面（FEN），一张 A4 纸就能印出白方和黑方各自视角的题卡，两人分头找进攻和防守，中英双语制卡免费、免登录，英文教练包另售 9 美元。🛠 OpenAI Codex（界面、排版、棋局交互和中文本地化）
+
+**[yiyunba](https://github.com/yiyunba)**
+
+* :white_check_mark: [爆款雷达](https://halfgrid.cc/radar/)：在 Chrome 侧栏按商品 ID 记录 Temu 每日销量，把当天销量与此前六天的日均销量放在一起比较，找出明天值得复查的商品。网页版可以直接导入表格试用。🛠 Codex（半格工房独立开发
+
 **[et1562864403](https://github.com/et1562864403)**
 
 * :white_check_mark: [Stream Week Atlas 直播週表](https://etorchard-csv.activecherry16.chatgpt.site/stream-week/tw/)：東京 2027 年 1 月 4 日週一早上 10 點開播，洛杉磯還是週日下午 5 點，主播排一次，觀眾點連結就能看當地時間，單一城市週表圖免費，多城市批次出圖另購。🛠 OpenAI Codex（ET Orchard Tools
