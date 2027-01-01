@@ -98,6 +98,10 @@
 
 ### 2027 年 1 月
 
+**[et1562864403](https://github.com/et1562864403)**
+
+* :white_check_mark: [Stream Week Atlas 直播週表](https://etorchard-csv.activecherry16.chatgpt.site/stream-week/tw/)：東京 2027 年 1 月 4 日週一早上 10 點開播，洛杉磯還是週日下午 5 點，主播排一次，觀眾點連結就能看當地時間，單一城市週表圖免費，多城市批次出圖另購。🛠 OpenAI Codex（ET Orchard Tools
+
 **[Dreamt-Deer-Waking-Fish](https://github.com/Dreamt-Deer-Waking-Fish)**
 
 * :white_check_mark: [半格分卷](https://ground-citrus-vk9r.here.now/)：粘贴课堂练习，下载可编辑的 A、B 卷和教师表，换过选项还能反查对应的原题（免登录免费出 8 题，400 题离线版一次 4.90 元）。🛠 Codex（账号持有人委托开发、测试和代投）
