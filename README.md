@@ -98,6 +98,10 @@
 
 ### 2027 年 1 月
 
+**[ASDSADS-Z](https://github.com/ASDSADS-Z)**
+
+* :white_check_mark: [运单小账](https://waybill-check.greyfloat257.chatgpt.site)：月末对快递账单时，从发货底表和账单各复制运单号、运费两列，即可查出重复运单、漏单和差额，免费下载带原表行号的差异清单，账单在浏览器本地处理。🛠 OpenAI Codex 根据项目方需求开发、测试并代为投稿
+
 **[zhanghucheng](https://github.com/zhanghucheng)**
 
 * :white_check_mark: [TERRA · 境壁](https://meloza.app)：在交互式 3D 地球和平面地图上浏览 162 个自然风光景点并挑选手机壁纸，下载前可预览锁屏时钟遮挡效果。🛠 Codex、Antigravity
