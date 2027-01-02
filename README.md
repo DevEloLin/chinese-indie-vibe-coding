@@ -98,6 +98,10 @@
 
 ### 2027 年 1 月
 
+**[zhanghucheng](https://github.com/zhanghucheng)**
+
+* :white_check_mark: [TERRA · 境壁](https://meloza.app)：在交互式 3D 地球和平面地图上浏览 162 个自然风光景点并挑选手机壁纸，下载前可预览锁屏时钟遮挡效果。🛠 Codex、Antigravity
+
 **[yeliuben-cloud](https://github.com/yeliuben-cloud)**
 
 * :white_check_mark: [声签 CueSift](https://yeliuben-cloud.github.io/cuesift/)：剪辑录音时，选中一声响指或打板声，在电脑浏览器里试听相似片段，勾选后导出 Audacity 标签或 CSV，全程本地处理，附中文实测步骤。🛠 OpenAI Codex（由项目作者主导
