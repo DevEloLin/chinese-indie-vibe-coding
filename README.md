@@ -128,6 +128,11 @@
 
 * :white_check_mark: [对单簿](https://duidanbu.zhkey12.chatgpt.site/)：给小店经营者用的免费 Excel 对账工具，在本机核对订单与到账两张表，扣除退款和手续费，找出互相抵消的差额与同号多笔，可导出带原行号的复核清单。🛠 OpenAI Codex
 
+**[hxy-0214](https://github.com/hxy-0214)**
+
+* :white_check_mark: [排排章](https://pin-parade.able-civet-1129.chatgpt.site/?lang=zh)：痛包里能排下几枚徽章？输入展示窗和徽章的尺寸，比较三种排法，免费导出 1∶1 的 A4 定位纸样。🛠 Codex · Gemini
+* :white_check_mark: [麦回](https://crumb-desk.able-civet-1129.chatgpt.site/)：在虚构烘焙店里问可颂几点出炉，换到店员一侧接手回复，改完常见问答就能回到顾客页试问。🛠 Codex · Gemini
+
 **[kinglongxxx](https://github.com/kinglongxxx)**
 
 * :white_check_mark: [FeedLatch 库存对表](https://feedlatch.pages.dev/zh)：店铺在本机比对两份库存表，按仓库查漏盘、盘亏和盘盈，或在导入前查供应商调价与库存清零，免费导出中文清单，另有付费的中英文离线报告工具。🛠 Codex（产品开发、中文界面、测试和经授权代投） · [仓库](https://github.com/kinglongxxx/feedlatch)
