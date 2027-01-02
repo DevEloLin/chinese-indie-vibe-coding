@@ -98,6 +98,10 @@
 
 ### 2027 年 1 月
 
+**[yeliuben-cloud](https://github.com/yeliuben-cloud)**
+
+* :white_check_mark: [声签 CueSift](https://yeliuben-cloud.github.io/cuesift/)：剪辑录音时，选中一声响指或打板声，在电脑浏览器里试听相似片段，勾选后导出 Audacity 标签或 CSV，全程本地处理，附中文实测步骤。🛠 OpenAI Codex（由项目作者主导
+
 **[YuanZTN](https://github.com/YuanZTN)**
 
 * :white_check_mark: [Pair Board 国际象棋双人题卡](https://chess-pair-board.netlify.app/zh/)：粘贴一个国际象棋局面（FEN），一张 A4 纸就能印出白方和黑方各自视角的题卡，两人分头找进攻和防守，中英双语制卡免费、免登录，英文教练包另售 9 美元。🛠 OpenAI Codex（界面、排版、棋局交互和中文本地化）
